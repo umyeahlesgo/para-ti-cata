@@ -731,12 +731,12 @@ body {
 
 /* A+ Letra Grande toggle */
 body.large-text .narration-scroll {
-  max-height: 25dvh;
+  max-height: 36dvh;
 }
 
 body.large-text .narration-text {
-  font-size: 22.5px;
-  line-height: 1.46;
+  font-size: 22px;
+  line-height: 1.42;
 }
 
 body.large-text .cadena-pill {
