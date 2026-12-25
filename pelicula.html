@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Nuestra Sangre y Nuestra Luz — Para ti, Cata</title>
+  <meta name="description" content="Película documental familiar en español de México dedicada con todo cariño a Cata." />
+  <meta name="theme-color" content="#150f0d" />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="heirloom-engine.css" />
+</head>
+<body>
+  <!-- Warm Candlelit Album Backdrop & Dust Motes -->
+  <div class="heirloom-bg" aria-hidden="true"></div>
+  <canvas id="dustCanvas" aria-hidden="true"></canvas>
+
+  <!-- Hidden HTML5 Narration Audio Element -->
+  <audio id="narrationAudio" preload="auto" playsinline></audio>
+
+  <!-- ======================================================================
+       WARM CANDLELIT START CURTAIN (Tapping unlocks iOS Safari Audio!)
+       ====================================================================== -->
+  <section id="startCurtain" class="start-curtain" aria-label="Bienvenida a la película familiar">
+    <div class="curtain-card">
+      <div class="curtain-cameo">
+        <img src="assets/portrait_Eduviges-Vicky-Ferreira_1960-2018_mom_obituary-profile.jpg" alt="Tu hermana Vicky" />
+      </div>
+      <p class="curtain-eyebrow">Álbum Familiar Documental · 1585 – Hoy</p>
+      <h1 class="curtain-title">Nuestra Sangre y Nuestra Luz</h1>
+      <p class="curtain-dedication">Para ti, Cata — con todo mi cariño, Frank</p>
+      <p class="curtain-desc">
+        Ponte cómoda y sube un poquito el volumen. Vamos a caminar paso a paso — sin prisas y siempre sabiendo de quién hablamos — desde Morelia y Ciudad Acuña hasta el retrato joven de tu papá en 1953 y la tinta viva de 1585.
+      </p>
+      <button type="button" id="btnStartFilm" class="curtain-cta">
+        ▶ Comenzar la Historia
+      </button>
+      <div class="curtain-meta-row">
+        <span>🎙 Narración cálida en español</span>
+        <span>♪ Guitarra suave</span>
+        <span>⏱ ~15 min · 15 escenas</span>
+      </div>
+      <div class="curtain-secondary-links">
+        <button type="button" id="btnCurtainChapters" class="curtain-ghost-btn">Ver por Capítulos</button>
+        <a href="index.html" class="curtain-ghost-btn">← Volver al Inicio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       MAIN FULL-VIEWPORT PORTRAIT-FIRST FILM SHELL (100dvh)
+       ====================================================================== -->
+  <main id="filmShell" class="film-shell is-paused">
+    <!-- ZONE 1: COMPACT TOP BAR -->
+    <header class="top-bar">
+      <a href="index.html" class="top-link" aria-label="Volver al inicio">
+        ← <span class="desktop-only-label">Inicio</span>
+      </a>
+
+      <!-- Mobile 5-Step Progress Pill -->
+      <button type="button" id="stepPillMobile" class="step-pill-mobile" aria-label="Ver los 5 pasos y 15 capítulos">
+        <span id="stepPillLabel" class="step-pill-label">1/5 · TÚ Y VICKY ▾</span>
+        <span id="stepDots" class="step-dots" aria-hidden="true"></span>
+      </button>
+
+      <!-- Desktop 5-Step Named Progress Ribbon -->
+      <nav id="stepRibbonDesktop" class="step-ribbon-desktop" aria-label="Progreso en cinco etapas"></nav>
+
+      <div class="top-right-group">
+        <button type="button" id="btnTextSize" class="top-btn" aria-pressed="false" aria-label="Aumentar tamaño de letra">
+          A+ <span class="desktop-only-label">Letra</span>
+        </button>
+        <button type="button" id="btnDocs" class="top-btn" aria-label="Ver documentos de esta escena">
+          📜 <span class="desktop-only-label">Documentos</span>
+          <span id="docsCountBadge" class="btn-badge-count">0</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- ZONE 2: PERSISTENT LIVING "CADENA FAMILIAR" BREADCRUMB STRIP -->
+    <section class="cadena-bar" aria-label="Cadena familiar actual">
+      <div class="cadena-header">
+        <span class="branch-indicator">
+          <span class="branch-dot" aria-hidden="true"></span>
+          <span id="branchLabel">Tu Generación y Tu Familia</span>
+        </span>
+        <span id="cadenaSceneNum" class="cadena-scene-num">Escena 1 de 15</span>
+      </div>
+      <div id="cadenaTrack" class="cadena-track" role="list" aria-label="Cómo se conecta esta persona contigo, Cata"></div>
+    </section>
+
+    <!-- ZONE 3: CENTER SOULFUL VISUAL STAGE -->
+    <section class="visual-stage" aria-label="Fotografía y documento de la escena">
+      <div class="stage-spread">
+        <figure id="albumFrame" class="album-frame">
+          <div id="albumMediaWrap" class="album-media-wrap">
+            <img
+              id="albumImg"
+              class="album-img"
+              src="assets/photo_Eduviges-Vicky-Ferreira_gallery_felicidad_group.jpg"
+              alt="Nuestra familia"
+            />
+          </div>
+          <div class="album-vignette" aria-hidden="true"></div>
+          <div id="svgFlourishLayer" class="svg-flourish-layer" aria-hidden="true"></div>
+
+          <figcaption class="frame-caption-bar">
+            <div class="frame-who-wrap">
+              <span id="frameWhoBadge" class="frame-who-badge">Para ti, Cata</span>
+              <p id="frameCaptionNote" class="frame-caption-note"></p>
+            </div>
+            <button type="button" id="btnFrameZoom" class="frame-zoom-btn" hidden aria-label="Ampliar documento o fotografía">
+              🔍 Ampliar
+            </button>
+          </figcaption>
+        </figure>
+
+        <!-- Companion Heirloom Card (visible gracefully on widescreen desktop) -->
+        <aside id="companionCard" class="companion-card" hidden aria-label="Nota o imagen complementaria"></aside>
+      </div>
+    </section>
+
+    <!-- ZONE 4: DEDICATED NARRATION & SUBTITLE PANEL CLEANLY BELOW VISUAL -->
+    <section class="narration-panel" aria-live="polite" aria-label="Narración en español">
+      <div class="narration-meta">
+        <span id="narrationKicker" class="narration-kicker">PARA TI, CATA · CIUDAD ACUÑA, 2009</span>
+        <span id="beatDots" class="beat-dots" aria-hidden="true">
+          <span class="beat-dot active"></span>
+          <span class="beat-dot"></span>
+          <span class="beat-dot"></span>
+        </span>
+      </div>
+      <div class="narration-scroll">
+        <p id="narrationText" class="narration-text"></p>
+      </div>
+      <div class="beat-progress-track" aria-hidden="true">
+        <div id="beatProgressFill" class="beat-progress-fill"></div>
+      </div>
+    </section>
+
+    <!-- ZONE 5: BIG THUMB-FRIENDLY BOTTOM CONTROLS -->
+    <footer class="controls-bar">
+      <div class="scrubber-row">
+        <div id="scrubberSegments" class="scrubber-segments" role="group" aria-label="Línea de tiempo de 15 escenas"></div>
+        <span id="timeReadout" class="time-readout">0:00 / 15:47</span>
+      </div>
+      <div class="controls-buttons">
+        <div class="ctrl-nav-group">
+          <button type="button" id="btnPrev" class="ctrl-btn" aria-label="Escena anterior">
+            ‹ <span class="ctrl-label-sm">Anterior</span>
+          </button>
+          <button type="button" id="btnNext" class="ctrl-btn" aria-label="Escena siguiente">
+            <span class="ctrl-label-sm">Siguiente</span> ›
+          </button>
+        </div>
+
+        <button type="button" id="btnPlayPause" class="ctrl-btn ctrl-play" aria-label="Reproducir película">
+          ▶ Reproducir
+        </button>
+
+        <div class="ctrl-audio-group">
+          <button type="button" id="btnVoiceToggle" class="ctrl-btn" aria-pressed="true" aria-label="Activar o silenciar voz del narrador" title="Voz del narrador">
+            🎙 <span class="ctrl-label-sm">Voz</span>
+          </button>
+          <button type="button" id="btnMusicToggle" class="ctrl-btn" aria-pressed="true" aria-label="Activar o silenciar guitarra suave" title="Música de guitarra">
+            ♪ <span class="ctrl-label-sm">Música</span>
+          </button>
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- ======================================================================
+       GENTLE END-OF-FILM KEEPSAKE OVERLAY
+       ====================================================================== -->
+  <section id="endingOverlay" class="ending-overlay" aria-hidden="true" aria-label="Cierre de la película">
+    <div class="curtain-card">
+      <div class="curtain-cameo">
+        <img src="assets/photo_Eduviges-Vicky-Ferreira_gallery_with_young_child.jpg" alt="Vicky y Frank" />
+      </div>
+      <p class="curtain-eyebrow">Siempre en Nuestra Luz</p>
+      <h2 class="curtain-title">Para ti, Cata</h2>
+      <p class="curtain-dedication">Con todo mi cariño, Frank</p>
+      <p class="curtain-desc">
+        Gracias por caminar casi quinientos años de nuestra familia conmigo. Cuando quieras revisar con calma cada fotografía, cada firma y todos los nombres de tus tíos y primos, aquí tienes nuestro archivo completo.
+      </p>
+      <div class="ending-actions">
+        <a href="archivo.html" class="curtain-cta" style="text-decoration:none;">📖 Abrir el Archivo Familiar</a>
+        <div class="curtain-secondary-links">
+          <button type="button" id="btnReplay" class="curtain-ghost-btn">↺ Volver a Ver</button>
+          <button type="button" id="btnEndingDocs" class="curtain-ghost-btn">📜 Ver Documentos</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================================
+       CHAPTER PICKER SHEET (15 ESCENAS AGRUPADAS EN 5 PASOS)
+       ====================================================================== -->
+  <div id="chapterBackdrop" class="sheet-backdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Elegir capítulo">
+    <div class="chapter-sheet">
+      <div class="sheet-head">
+        <h2 class="sheet-title">Capítulos de la Historia</h2>
+        <button type="button" id="btnCloseChapters" class="sheet-close" aria-label="Cerrar capítulos">✕</button>
+      </div>
+      <div id="chapterList" class="sheet-body"></div>
+    </div>
+  </div>
+
+  <!-- ======================================================================
+       100% SPANISH MOBILE-FRIENDLY DOCUMENT LIGHTBOX
+       ====================================================================== -->
+  <div id="docModal" class="doc-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Lector de documento histórico">
+    <div class="doc-header">
+      <div class="doc-header-title">
+        <h2 id="docTitle">Documento Histórico</h2>
+        <p id="docSub"></p>
+      </div>
+      <button type="button" id="btnCloseDoc" class="sheet-close" aria-label="Cerrar documento">✕</button>
+    </div>
+
+    <div class="doc-toolbar">
+      <div class="doc-tool-group">
+        <button type="button" id="btnDocZoom" class="doc-btn">🔍 Acercar 1×</button>
+        <button type="button" id="btnDocEnhance" class="doc-btn">✨ Aclarar Tinta</button>
+      </div>
+      <div class="doc-tool-group">
+        <button type="button" id="btnDocPrev" class="doc-btn" aria-label="Documento anterior">‹ Ant.</button>
+        <button type="button" id="btnDocNext" class="doc-btn" aria-label="Siguiente documento">Sig. ›</button>
+      </div>
+    </div>
+
+    <div id="docMobileTabs" class="doc-mobile-tabs" role="tablist">
+      <button type="button" class="doc-tab-btn is-active" data-tab="imagen" role="tab">🖼 Imagen</button>
+      <button type="button" class="doc-tab-btn" data-tab="cuenta" role="tab">💬 Qué nos cuenta</button>
+      <button type="button" class="doc-tab-btn" data-tab="lectura" role="tab">📜 Lectura clara</button>
+    </div>
+
+    <div class="doc-body">
+      <div id="docPaneImage" class="doc-pane-image">
+        <img id="docImageEl" src="" alt="" />
+      </div>
+      <div id="docPaneText" class="doc-pane-text is-hidden-mobile">
+        <span id="docWhoChip" class="doc-who-chip"></span>
+
+        <section id="docSecCuenta" class="doc-pane-section">
+          <h3 class="doc-reading-h3">Qué nos cuenta</h3>
+          <p id="docCuentaText" class="doc-reading-p"></p>
+        </section>
+
+        <section id="docSecLectura" class="doc-pane-section">
+          <h3 class="doc-reading-h3">Lectura clara</h3>
+          <p id="docLecturaText" class="doc-reading-p"></p>
+          <p id="docFuenteText" class="doc-reading-source"></p>
+        </section>
+      </div>
+    </div>
+
+    <div id="docThumbsBar" class="doc-thumbs-bar" hidden></div>
+  </div>
+
+  <!-- Catálogo compartido de documentos históricos en español -->
+  <script src="documentos-data.js" onerror="void 0"></script>
+  <script src="pelicula-data.js"></script>
+  <script src="heirloom-engine.js"></script>
+</body>
+</html>

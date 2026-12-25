@@ -1,0 +1,724 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Nuestra Sangre y Nuestra Luz · Para Ti, Cata</title>
+  <meta name="description" content="Un espacio familiar preparado con todo cariño para Cata: película documental en español, árbol familiar paso a paso, documentos antiguos (1585–2009) y recuerdos." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-deep: #150f0d;
+      --bg-surface: #201613;
+      --bg-elevated: #2a1d19;
+      --linen: #faf3e7;
+      --linen-soft: #e9dcc7;
+      --linen-muted: #c8b69e;
+      --cantera: #d9957a;
+      --gold: #e5c07b;
+      --gold-deep: #b8893c;
+      --sage: #74a383;
+      --talavera: #5c92c4;
+      --border-soft: rgba(229, 192, 123, 0.22);
+      --border-strong: rgba(229, 192, 123, 0.48);
+      --shadow-warm: 0 22px 54px rgba(0, 0, 0, 0.52);
+      --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --base-size: 16px;
+    }
+
+    html.large-text {
+      --base-size: 19px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      font-size: var(--base-size);
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      font-family: var(--font-sans);
+      background-color: var(--bg-deep);
+      background-image:
+        radial-gradient(ellipse 85% 55% at 50% 0%, rgba(217, 149, 122, 0.14), transparent 65%),
+        radial-gradient(ellipse 70% 45% at 50% 100%, rgba(229, 192, 123, 0.08), transparent 70%);
+      color: var(--linen);
+      line-height: 1.65;
+      padding-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    /* Top utility strip */
+    .top-strip {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 16px 20px 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .top-kicker {
+      font-size: 0.78rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      font-weight: 600;
+    }
+
+    .text-size-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      min-height: 44px;
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--border-soft);
+      background: rgba(250, 243, 231, 0.05);
+      color: var(--linen-soft);
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+    }
+
+    .text-size-btn:hover,
+    .text-size-btn:focus-visible {
+      background: rgba(229, 192, 123, 0.14);
+      border-color: var(--gold);
+      color: var(--linen);
+      outline: none;
+    }
+
+    .text-size-btn[aria-pressed="true"] {
+      background: rgba(229, 192, 123, 0.22);
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+
+    /* Main centered heirloom column */
+    .hub-wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 12px 18px 48px;
+    }
+
+    .welcome-card {
+      position: relative;
+      background: linear-gradient(175deg, rgba(42, 29, 25, 0.94) 0%, rgba(28, 19, 16, 0.98) 100%);
+      border: 1px solid var(--border-soft);
+      border-radius: 26px;
+      padding: 32px 22px 30px;
+      box-shadow: var(--shadow-warm);
+      overflow: hidden;
+    }
+
+    .welcome-card::before {
+      content: "";
+      position: absolute;
+      inset: 10px;
+      border: 1px solid rgba(229, 192, 123, 0.11);
+      border-radius: 18px;
+      pointer-events: none;
+    }
+
+    .welcome-inner {
+      position: relative;
+      z-index: 1;
+      text-align: center;
+    }
+
+    /* Duo Portrait Medallion */
+    .duo-medallion {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 20px;
+      position: relative;
+    }
+
+    .medallion-frame {
+      position: relative;
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid var(--gold);
+      background: #140e0c;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55), 0 0 0 5px rgba(229, 192, 123, 0.12);
+      flex-shrink: 0;
+    }
+
+    .medallion-frame.vicky-frame {
+      z-index: 2;
+      margin-right: -18px;
+    }
+
+    .medallion-frame.pedro-frame {
+      z-index: 1;
+      border-color: var(--cantera);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55), 0 0 0 5px rgba(217, 149, 122, 0.14);
+    }
+
+    .medallion-frame img.vicky-img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 18%;
+      display: block;
+    }
+
+    /* Pixel-accurate framing of Pedro's 1953 portrait inside the 2600x754 Laredo card */
+    .medallion-frame img.pedro-img {
+      position: absolute;
+      height: 355%;
+      width: auto;
+      max-width: none;
+      left: 50%;
+      top: 50%;
+      transform: translate(-62.1%, -38.2%);
+      filter: sepia(18%) contrast(1.06) brightness(1.02);
+      display: block;
+    }
+
+    .medallion-caption {
+      font-size: 0.82rem;
+      color: var(--linen-muted);
+      margin: 0 0 18px;
+      letter-spacing: 0.02em;
+    }
+
+    .dedication-pill {
+      display: inline-block;
+      padding: 5px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(217, 149, 122, 0.36);
+      background: rgba(217, 149, 122, 0.1);
+      color: var(--cantera);
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 12px;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 7.2vw, 3.25rem);
+      font-weight: 600;
+      line-height: 1.12;
+      color: var(--linen);
+      margin: 0 0 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .hero-subtitle {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: clamp(1.22rem, 4vw, 1.55rem);
+      color: var(--gold);
+      margin: 0 0 20px;
+      font-weight: 500;
+    }
+
+    .divider-ornament {
+      width: 96px;
+      height: 1px;
+      margin: 0 auto 22px;
+      background: linear-gradient(90deg, transparent, var(--gold), transparent);
+      opacity: 0.65;
+    }
+
+    .welcome-letter {
+      max-width: 600px;
+      margin: 0 auto 26px;
+      text-align: left;
+      background: rgba(250, 243, 231, 0.045);
+      border-left: 3px solid var(--gold);
+      border-radius: 0 14px 14px 0;
+      padding: 18px 20px;
+      color: var(--linen-soft);
+      font-size: 1.02rem;
+    }
+
+    .welcome-letter p {
+      margin: 0 0 12px;
+    }
+
+    .welcome-letter p:last-child {
+      margin-bottom: 0;
+    }
+
+    .welcome-letter strong {
+      color: var(--linen);
+      font-weight: 600;
+    }
+
+    /* Primary Movie CTA — Impossible to miss (56px+ tall) */
+    .primary-cta {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      max-width: 540px;
+      min-height: 66px;
+      margin: 0 auto;
+      padding: 16px 24px;
+      border-radius: 18px;
+      background: linear-gradient(135deg, #e7c37c 0%, #cf9854 55%, #b97d42 100%);
+      color: #19100c;
+      font-weight: 700;
+      box-shadow: 0 14px 32px rgba(207, 152, 84, 0.34), inset 0 1px 0 rgba(255, 255, 255, 0.45);
+      transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    }
+
+    .primary-cta:hover,
+    .primary-cta:focus-visible {
+      transform: translateY(-2px);
+      box-shadow: 0 18px 38px rgba(229, 192, 123, 0.45);
+      filter: brightness(1.04);
+      outline: 2px solid var(--linen);
+      outline-offset: 3px;
+    }
+
+    .primary-cta-main {
+      font-size: 1.15rem;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    .primary-cta-sub {
+      font-size: 0.86rem;
+      font-weight: 600;
+      opacity: 0.86;
+      margin-top: 3px;
+    }
+
+    .reassurance-note {
+      margin: 14px auto 0;
+      font-size: 0.88rem;
+      color: var(--linen-muted);
+      max-width: 480px;
+    }
+
+    /* 3 Calm Secondary Cards */
+    .section-label {
+      margin: 34px 4px 14px;
+      font-family: var(--font-serif);
+      font-size: 1.48rem;
+      font-weight: 600;
+      color: var(--linen);
+      text-align: center;
+    }
+
+    .section-hint {
+      margin: 0 auto 20px;
+      text-align: center;
+      font-size: 0.94rem;
+      color: var(--linen-muted);
+      max-width: 560px;
+    }
+
+    .cards-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .calm-card {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      padding: 20px 20px;
+      border-radius: 20px;
+      background: linear-gradient(160deg, rgba(38, 26, 22, 0.92), rgba(26, 18, 15, 0.96));
+      border: 1px solid var(--border-soft);
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+      min-height: 96px;
+    }
+
+    .calm-card:hover,
+    .calm-card:focus-visible {
+      transform: translateY(-2px);
+      border-color: var(--border-strong);
+      background: linear-gradient(160deg, rgba(48, 33, 28, 0.96), rgba(31, 21, 18, 0.98));
+      outline: none;
+    }
+
+    .card-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.55rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .card-arbol .card-icon {
+      background: rgba(116, 163, 131, 0.16);
+      border: 1px solid rgba(116, 163, 131, 0.36);
+    }
+
+    .card-docs .card-icon {
+      background: rgba(92, 146, 196, 0.16);
+      border: 1px solid rgba(92, 146, 196, 0.36);
+    }
+
+    .card-recuerdos .card-icon {
+      background: rgba(217, 149, 122, 0.16);
+      border: 1px solid rgba(217, 149, 122, 0.36);
+    }
+
+    .card-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .card-title {
+      font-family: var(--font-serif);
+      font-size: 1.38rem;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--linen);
+      margin: 0 0 6px;
+    }
+
+    .card-desc {
+      margin: 0 0 10px;
+      font-size: 0.95rem;
+      color: var(--linen-soft);
+      line-height: 1.55;
+    }
+
+    .card-go {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--gold);
+    }
+
+    /* Printable Heirloom Book PDF Card */
+    .pdf-keepsake-card {
+      margin-top: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding: 22px 20px;
+      border-radius: 22px;
+      background: linear-gradient(155deg, rgba(48, 33, 27, 0.94) 0%, rgba(28, 19, 16, 0.98) 100%);
+      border: 1px solid rgba(229, 192, 123, 0.34);
+      box-shadow: 0 14px 36px rgba(0, 0, 0, 0.42);
+    }
+
+    .pdf-keepsake-top {
+      display: flex;
+      align-items: flex-start;
+      gap: 15px;
+    }
+
+    .pdf-keepsake-icon {
+      width: 52px;
+      height: 52px;
+      border-radius: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.55rem;
+      flex-shrink: 0;
+      background: rgba(229, 192, 123, 0.14);
+      border: 1px solid rgba(229, 192, 123, 0.38);
+    }
+
+    .pdf-keepsake-meta {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .pdf-keepsake-pill {
+      display: inline-block;
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 4px;
+    }
+
+    .pdf-keepsake-title {
+      font-family: var(--font-serif);
+      font-size: 1.44rem;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--linen);
+      margin: 0 0 6px;
+    }
+
+    .pdf-keepsake-desc {
+      margin: 0;
+      font-size: 0.94rem;
+      color: var(--linen-soft);
+      line-height: 1.55;
+    }
+
+    .pdf-download-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 52px;
+      padding: 12px 20px;
+      border-radius: 14px;
+      border: 1px solid rgba(229, 192, 123, 0.56);
+      background: rgba(229, 192, 123, 0.14);
+      color: var(--gold);
+      font-family: var(--font-sans);
+      font-size: 0.96rem;
+      font-weight: 700;
+      text-align: center;
+      transition: background 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.18s ease;
+    }
+
+    .pdf-download-btn:hover,
+    .pdf-download-btn:focus-visible {
+      background: linear-gradient(135deg, #e7c37c 0%, #cf9854 100%);
+      border-color: var(--gold);
+      color: #19100c;
+      transform: translateY(-1px);
+      outline: 2px solid var(--linen);
+      outline-offset: 2px;
+    }
+
+    /* Footer */
+    .hub-footer {
+      margin-top: 38px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(229, 192, 123, 0.14);
+      text-align: center;
+    }
+
+    .footer-sign {
+      font-family: var(--font-serif);
+      font-style: italic;
+      font-size: 1.32rem;
+      color: var(--gold);
+      margin: 0 0 8px;
+    }
+
+    .footer-note {
+      font-size: 0.82rem;
+      color: var(--linen-muted);
+      margin: 0;
+    }
+
+    @media (min-width: 720px) {
+      .hub-wrap {
+        padding: 18px 28px 64px;
+      }
+
+      .welcome-card {
+        padding: 46px 48px 42px;
+      }
+
+      .medallion-frame {
+        width: 132px;
+        height: 132px;
+      }
+
+      .medallion-frame.vicky-frame {
+        margin-right: -22px;
+      }
+
+      .cards-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+
+      .calm-card {
+        flex-direction: column;
+        padding: 24px 22px;
+        min-height: 220px;
+      }
+
+      .card-go {
+        margin-top: auto;
+      }
+
+      .pdf-keepsake-card {
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        padding: 24px 26px;
+        gap: 22px;
+      }
+
+      .pdf-download-btn {
+        width: auto;
+        flex-shrink: 0;
+        padding: 12px 22px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="top-strip">
+    <span class="top-kicker">Historia Familiar · 1585 – Hoy</span>
+    <button type="button" class="text-size-btn" id="btnTextSize" aria-pressed="false" aria-label="Aumentar tamaño de letra">
+      <span aria-hidden="true">A+</span> Letra Grande
+    </button>
+  </header>
+
+  <main class="hub-wrap">
+    <section class="welcome-card" aria-labelledby="hub-title">
+      <div class="welcome-inner">
+        <div class="duo-medallion" aria-label="Retratos de tu hermana Vicky y de tu papá Pedro en 1953">
+          <div class="medallion-frame vicky-frame">
+            <img
+              class="vicky-img"
+              src="assets/portrait_Eduviges-Vicky-Ferreira_1960-2018_mom_obituary-profile.jpg"
+              alt="Retrato de tu hermana Vicky (Eduviges Balderas Sánchez)"
+              loading="eager"
+            />
+          </div>
+          <div class="medallion-frame pedro-frame">
+            <img
+              class="pedro-img"
+              src="assets/rec_1953_pedro_balderas_arteaga_portrait_card.jpg"
+              alt="Retrato original de tu papá José Pedro Balderas Arteaga el 19 de mayo de 1953"
+              loading="eager"
+            />
+          </div>
+        </div>
+        <p class="medallion-caption">Tu hermana Vicky y tu papá Pedro (retrato de 1953)</p>
+
+        <span class="dedication-pill">Para Ti, Cata</span>
+        <h1 class="hero-title" id="hub-title">Nuestra Sangre y Nuestra Luz</h1>
+        <p class="hero-subtitle">Cuatro siglos y medio de tu familia, reunidos con calma para ti</p>
+
+        <div class="divider-ornament" aria-hidden="true"></div>
+
+        <div class="welcome-letter">
+          <p><strong>Cata, preparé este espacio con todo mi cariño para ti.</strong></p>
+          <p>Aquí reuní la historia verdadera de nuestra familia — desde tus días y los de mi mamá Vicky en Morelia, el retrato joven de tu papá Pedro en 1953 y la casa de tus abuelos en El Salto, hasta los libros antiguos de Michoacán, el Lago de Cuitzeo y una página escrita a mano en 1585.</p>
+          <p>No hay ninguna prisa: puedes comenzar viendo tu película narrada en español, y después volver cuando gustes para explorar el árbol familiar y leer cada documento a tu propio ritmo.</p>
+        </div>
+
+        <a class="primary-cta" href="pelicula.html">
+          <span class="primary-cta-main">▶ Ver Tu Película (En Español · 15 Escenas)</span>
+          <span class="primary-cta-sub">Narrada en español de México · Con subtítulos claros y música suave</span>
+        </a>
+
+        <p class="reassurance-note">Puedes pausar, regresar o agrandar la letra en cualquier momento.</p>
+      </div>
+    </section>
+
+    <h2 class="section-label">O explora a tu propio paso</h2>
+    <p class="section-hint">Cada sección está organizada con calma, una generación a la vez, con letra clara y actas originales.</p>
+
+    <nav class="cards-grid" aria-label="Secciones del archivo familiar">
+      <a class="calm-card card-arbol" href="archivo.html#arbol">
+        <div class="card-icon" aria-hidden="true">🌳</div>
+        <div class="card-body">
+          <h3 class="card-title">Tu Árbol Familiar Paso a Paso</h3>
+          <p class="card-desc">Explora con calma cada generación y a los diez hijos de tus abuelos Francisco y Martina.</p>
+          <span class="card-go">Abrir el árbol →</span>
+        </div>
+      </a>
+
+      <a class="calm-card card-docs" href="archivo.html#documentos">
+        <div class="card-icon" aria-hidden="true">📜</div>
+        <div class="card-body">
+          <h3 class="card-title">Los Documentos Antiguos (1585–2009)</h3>
+          <p class="card-desc">Lee en español claro las actas originales, firmas y cartas fronterizas de tu familia.</p>
+          <span class="card-go">Ver los documentos →</span>
+        </div>
+      </a>
+
+      <a class="calm-card card-recuerdos" href="archivo.html#recuerdos">
+        <div class="card-icon" aria-hidden="true">🖼</div>
+        <div class="card-body">
+          <h3 class="card-title">Recuerdos y Lugares de Tu Historia</h3>
+          <p class="card-desc">Fotografías de Vicky, tu papá en 1953, Morelia, El Salto, el Lago de Cuitzeo y Ciudad Acuña.</p>
+          <span class="card-go">Ver galería y lugares →</span>
+        </div>
+      </a>
+    </nav>
+
+    <section class="pdf-keepsake-card" aria-labelledby="pdf-book-title">
+      <div class="pdf-keepsake-top">
+        <div class="pdf-keepsake-icon" aria-hidden="true">📖</div>
+        <div class="pdf-keepsake-meta">
+          <span class="pdf-keepsake-pill">Edición Imprimible · 20 Páginas</span>
+          <h3 class="pdf-keepsake-title" id="pdf-book-title">Tu Libro Familiar para Imprimir y Guardar</h3>
+          <p class="pdf-keepsake-desc">Una edición de 20 páginas con las fotografías, el árbol generacional y las actas principales en español, lista para imprimir o guardar para siempre en familia.</p>
+        </div>
+      </div>
+      <a class="pdf-download-btn" href="El-Libro-Familiar-Balderas-Para-Cata.pdf" download>
+        ↓ Descargar Libro Familiar Imprimible (PDF)
+      </a>
+    </section>
+
+    <footer class="hub-footer">
+      <p class="footer-sign">Hecho con todo mi amor y gratitud para ti, Cata. — Frank</p>
+      <p class="footer-note">Archivo privado familiar · Elaborado con fuentes parroquiales, registros civiles y fotografías originales.</p>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      var KEY = 'cata_large_text';
+      var btn = document.getElementById('btnTextSize');
+      var root = document.documentElement;
+
+      function apply(enabled) {
+        root.classList.toggle('large-text', enabled);
+        if (btn) {
+          btn.setAttribute('aria-pressed', enabled ? 'true' : 'false');
+          btn.innerHTML = enabled
+            ? '<span aria-hidden="true">A−</span> Letra Normal'
+            : '<span aria-hidden="true">A+</span> Letra Grande';
+        }
+      }
+
+      try {
+        apply(localStorage.getItem(KEY) === '1');
+      } catch (e) {
+        apply(false);
+      }
+
+      if (btn) {
+        btn.addEventListener('click', function () {
+          var next = !root.classList.contains('large-text');
+          apply(next);
+          try {
+            localStorage.setItem(KEY, next ? '1' : '0');
+          } catch (e) {}
+        });
+      }
+    })();
+  </script>
+</body>
+</html>

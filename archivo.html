@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>Archivo Familiar y Árbol Paso a Paso · Para Ti, Cata</title>
+  <meta name="description" content="Explora con calma el árbol familiar, los diez hijos de tus abuelos Francisco y Martina, los 70 documentos antiguos (1585–2009) y las fotos y lugares de tu historia." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="archivo.css" />
+</head>
+<body>
+  <!-- Sticky Mobile-First Warm Navigation -->
+  <header class="site-nav">
+    <div class="nav-inner">
+      <div class="nav-row-top">
+        <div class="nav-left-actions">
+          <a class="nav-btn" href="index.html">← Inicio</a>
+          <a class="nav-btn nav-btn-film" href="pelicula.html">▶ <span class="nav-label-ext">Ver </span>Película</a>
+        </div>
+        <button type="button" class="nav-btn nav-btn-size" id="btnTextSize" aria-pressed="false" aria-label="Cambiar tamaño de letra">
+          A+ Letra<span class="nav-label-ext"> Grande</span>
+        </button>
+      </div>
+      <nav class="nav-tabs" aria-label="Secciones del archivo">
+        <a class="nav-tab is-active" href="#arbol" data-nav="arbol">🌳 Árbol</a>
+        <a class="nav-tab" href="#tios" data-nav="tios">👨‍👩‍👧‍👦 Tus Tíos</a>
+        <a class="nav-tab" href="#documentos" data-nav="documentos">📜 Documentos</a>
+        <a class="nav-tab" href="#recuerdos" data-nav="recuerdos">🖼 Recuerdos</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <!-- Calm Orientation Hero -->
+    <section class="archive-hero" aria-labelledby="archive-title">
+      <span class="hero-kicker">Archivo Familiar Privado · Para Ti, Cata</span>
+      <h1 id="archive-title">Tu Árbol, Tus Documentos y Tus Recuerdos</h1>
+      <p>Todo está organizado sin prisas, un capítulo a la vez. Toca cualquier nombre para leer su historia y ver su acta original en español claro, o agranda la letra en cualquier momento con el botón <strong>A+ Letra Grande</strong>.</p>
+      <div class="branch-legend" aria-label="Colores de cada rama familiar">
+        <span class="legend-pill"><span class="legend-dot" style="background:#e5c07b"></span>Oro Cantera · Tu Familia</span>
+        <span class="legend-pill"><span class="legend-dot" style="background:#d4845a"></span>Terracota · Rama Balderas</span>
+        <span class="legend-pill"><span class="legend-dot" style="background:#74a383"></span>Verde · Rama Arteaga</span>
+        <span class="legend-pill"><span class="legend-dot" style="background:#5c92c4"></span>Azul Talavera · Cuitzeo y 1585</span>
+      </div>
+    </section>
+
+    <!-- SECTION 1: FAMILY TREE (7 CALM CHAPTERS) -->
+    <section class="archive-section" id="arbol" aria-labelledby="arbol-heading">
+      <div class="section-head">
+        <span class="section-kicker">Paso a Paso · 7 Capítulos Claros</span>
+        <h2 id="arbol-heading">Tu Árbol Familiar</h2>
+        <p>Abre un capítulo a la vez para conocer a cada persona sin perder el hilo. Al tocar una tarjeta verás cómo se conecta contigo y podrás abrir sus actas originales.</p>
+      </div>
+
+      <div class="tree-controls">
+        <button type="button" class="soft-action-btn" id="btnJumpTios">👨‍👩‍👧‍👦 Ir directo a los diez hijos de Francisco y Martina</button>
+        <button type="button" class="soft-action-btn" id="btnToggleAllChapters">Abrir todos los capítulos</button>
+      </div>
+
+      <div class="chapters-stack" id="treeChapters"></div>
+    </section>
+
+    <!-- SECTION 2: 70-EXHIBIT SPANISH DOCUMENT VAULT -->
+    <section class="archive-section" id="documentos" aria-labelledby="docs-heading">
+      <div class="section-head">
+        <span class="section-kicker">Bóveda Histórica · 1585–2009</span>
+        <h2 id="docs-heading">Los Documentos Antiguos</h2>
+        <p>Actas parroquiales, registros civiles, firmas manuscritas, tarjetas fronterizas de Bolívar #926, fotografías y lugares históricos — todos con su lectura clara en español y lupa para acercar la tinta.</p>
+      </div>
+
+      <div class="vault-toolbar">
+        <div class="filter-pills" id="vaultFilters" role="tablist" aria-label="Filtrar documentos por tema"></div>
+        <div class="vault-search-row">
+          <div class="search-input-wrap">
+            <span class="search-icon" aria-hidden="true">🔍</span>
+            <input
+              type="search"
+              id="vaultSearch"
+              class="search-input"
+              placeholder="Buscar por nombre, año o lugar (ej. Pedro, 1953, Ferreira, El Salto, 1585)..."
+              aria-label="Buscar documentos por nombre, año o lugar"
+            />
+          </div>
+          <span class="vault-count" id="vaultCount">Cargando documentos...</span>
+        </div>
+      </div>
+
+      <div class="docs-grid" id="vaultGrid"></div>
+    </section>
+
+    <!-- SECTION 3: RECUERDOS Y LUGARES -->
+    <section class="archive-section" id="recuerdos" aria-labelledby="recuerdos-heading">
+      <div class="section-head">
+        <span class="section-kicker">Álbum y Geografía de Tu Sangre</span>
+        <h2 id="recuerdos-heading">Recuerdos y Lugares de Tu Historia</h2>
+        <p>Toca cualquier fotografía o paisaje para verlo en grande y leer su recuerdo completo.</p>
+      </div>
+
+      <h3 class="sub-gallery-title">Fotografías de Familia y Recorte de 2009</h3>
+      <div class="gallery-grid" id="fotosGrid"></div>
+
+      <h3 class="sub-gallery-title">Doce Lugares que Guardan Tu Historia</h3>
+      <div class="gallery-grid" id="lugaresGrid"></div>
+    </section>
+  </main>
+
+  <footer class="archive-footer">
+    <p class="archive-footer-sign">Hecho con todo mi amor y gratitud para ti, Cata. — Frank</p>
+    <p style="margin:0;font-size:0.86rem;color:var(--linen-muted);">Archivo privado familiar · Elaborado con fuentes primarias verificadas.</p>
+    <div class="archive-footer-links">
+      <a class="nav-btn" href="index.html">← Volver al Inicio</a>
+      <a class="nav-btn nav-btn-film" href="pelicula.html">▶ Ver Tu Película</a>
+      <a class="nav-btn" href="El-Libro-Familiar-Balderas-Para-Cata.pdf" download>↓ Libro Imprimible (PDF · 20 págs.)</a>
+    </div>
+  </footer>
+
+  <!-- PERSON DETAIL BOTTOM-SHEET / SIDE-DRAWER -->
+  <div class="overlay-backdrop" id="personDrawerBackdrop" role="dialog" aria-modal="true" aria-labelledby="sheetPersonName" hidden>
+    <div class="person-sheet">
+      <div class="sheet-header">
+        <div>
+          <div class="chain-strip" id="sheetChain"></div>
+          <h3 class="sheet-title" id="sheetPersonName"></h3>
+          <p class="sheet-formal" id="sheetPersonFormal"></p>
+          <p class="sheet-dates" id="sheetPersonDates"></p>
+        </div>
+        <button type="button" class="sheet-close" id="btnClosePerson" aria-label="Cerrar ficha">✕</button>
+      </div>
+      <div class="sheet-scroll" id="sheetBody"></div>
+    </div>
+  </div>
+
+  <!-- SPANISH 2-PANE / MOBILE-STACKED DOCUMENT READER MODAL -->
+  <div class="doc-modal-backdrop" id="docModalBackdrop" role="dialog" aria-modal="true" aria-labelledby="readerTitle" hidden>
+    <div class="doc-modal">
+      <div class="doc-modal-topbar">
+        <div class="doc-modal-nav">
+          <button type="button" class="modal-ctrl-btn" id="btnDocPrev" aria-label="Documento anterior">◀<span class="modal-nav-label"> Anterior</span></button>
+          <span class="doc-modal-counter" id="docCounter">1 de 70</span>
+          <button type="button" class="modal-ctrl-btn" id="btnDocNext" aria-label="Documento siguiente"><span class="modal-nav-label">Siguiente </span>▶</button>
+        </div>
+        <button type="button" class="modal-ctrl-btn modal-close-btn" id="btnCloseDoc" aria-label="Cerrar lector">Cerrar ✕</button>
+      </div>
+
+      <div class="doc-modal-body">
+        <div class="doc-viewer-pane">
+          <div class="doc-image-stage" id="docImageStage">
+            <img id="docModalImg" src="" alt="" />
+          </div>
+          <div class="doc-viewer-tools">
+            <button type="button" class="modal-ctrl-btn" id="btnZoomOut" aria-label="Alejar imagen">− Alejar</button>
+            <button type="button" class="modal-ctrl-btn" id="btnZoomReset" aria-label="Ajustar imagen">Ajustar</button>
+            <button type="button" class="modal-ctrl-btn" id="btnZoomIn" aria-label="Acercar imagen">+ Acercar</button>
+            <button type="button" class="modal-ctrl-btn" id="btnInkEnhance" aria-pressed="false">✨ Aclarar Tinta</button>
+          </div>
+        </div>
+
+        <div class="doc-reading-pane" id="docReadingPane">
+          <span class="reader-badge" id="readerBadge"></span>
+          <h2 class="reader-title" id="readerTitle"></h2>
+          <div class="reader-meta-grid">
+            <span id="readerDate"></span>
+            <span id="readerPlace"></span>
+          </div>
+
+          <div class="reader-block">
+            <h3>Qué nos cuenta</h3>
+            <p id="readerSummary"></p>
+            <ul class="reader-facts" id="readerFacts"></ul>
+          </div>
+
+          <div class="reader-block" id="readerTranscriptBlock">
+            <h3>Lectura clara</h3>
+            <div class="reader-transcript" id="readerTranscript"></div>
+            <details class="reader-original-details" id="readerOriginalWrap">
+              <summary>Ver texto original antiguo (tal como fue escrito)</summary>
+              <div class="reader-original-text" id="readerOriginal"></div>
+            </details>
+          </div>
+
+          <p class="reader-source" id="readerSource"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Data & Logic Scripts -->
+  <script src="documentos-data.js"></script>
+  <script src="arbol-data.js"></script>
+  <script src="archivo.js"></script>
+</body>
+</html>

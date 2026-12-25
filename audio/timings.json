@@ -1,0 +1,227 @@
+[
+  {
+    "scene": 1,
+    "audioSrc": "audio/escena_01.mp3",
+    "beatStarts": [
+      0.0,
+      14.87,
+      28.49
+    ],
+    "beatDurs": [
+      13.84,
+      12.56,
+      18.13
+    ],
+    "dur": 48.59
+  },
+  {
+    "scene": 2,
+    "audioSrc": "audio/escena_02.mp3",
+    "beatStarts": [
+      0.0,
+      22.26,
+      42.85
+    ],
+    "beatDurs": [
+      21.24,
+      19.54,
+      19.43
+    ],
+    "dur": 64.26
+  },
+  {
+    "scene": 3,
+    "audioSrc": "audio/escena_03.mp3",
+    "beatStarts": [
+      0.0,
+      21.22,
+      42.38
+    ],
+    "beatDurs": [
+      20.19,
+      20.11,
+      22.07
+    ],
+    "dur": 66.43
+  },
+  {
+    "scene": 4,
+    "audioSrc": "audio/escena_04.mp3",
+    "beatStarts": [
+      0.0,
+      18.4,
+      39.67
+    ],
+    "beatDurs": [
+      17.37,
+      20.22,
+      17.55
+    ],
+    "dur": 59.19
+  },
+  {
+    "scene": 5,
+    "audioSrc": "audio/escena_05.mp3",
+    "beatStarts": [
+      0.0,
+      21.09,
+      35.23
+    ],
+    "beatDurs": [
+      20.06,
+      13.09,
+      19.8
+    ],
+    "dur": 57.0
+  },
+  {
+    "scene": 6,
+    "audioSrc": "audio/escena_06.mp3",
+    "beatStarts": [
+      0.0,
+      22.58,
+      42.54
+    ],
+    "beatDurs": [
+      21.55,
+      18.91,
+      18.76
+    ],
+    "dur": 63.27
+  },
+  {
+    "scene": 7,
+    "audioSrc": "audio/escena_07.mp3",
+    "beatStarts": [
+      0.0,
+      16.18,
+      36.4
+    ],
+    "beatDurs": [
+      15.15,
+      19.17,
+      20.14
+    ],
+    "dur": 58.52
+  },
+  {
+    "scene": 8,
+    "audioSrc": "audio/escena_08.mp3",
+    "beatStarts": [
+      0.0,
+      17.2,
+      52.39
+    ],
+    "beatDurs": [
+      16.17,
+      34.14,
+      19.28
+    ],
+    "dur": 73.64
+  },
+  {
+    "scene": 9,
+    "audioSrc": "audio/escena_09.mp3",
+    "beatStarts": [
+      0.0,
+      19.68,
+      39.59
+    ],
+    "beatDurs": [
+      18.65,
+      18.86,
+      17.06
+    ],
+    "dur": 58.62
+  },
+  {
+    "scene": 10,
+    "audioSrc": "audio/escena_10.mp3",
+    "beatStarts": [
+      0.0,
+      18.84,
+      40.71
+    ],
+    "beatDurs": [
+      17.82,
+      20.82,
+      23.72
+    ],
+    "dur": 66.4
+  },
+  {
+    "scene": 11,
+    "audioSrc": "audio/escena_11.mp3",
+    "beatStarts": [
+      0.0,
+      27.23,
+      46.2
+    ],
+    "beatDurs": [
+      26.2,
+      17.92,
+      25.36
+    ],
+    "dur": 73.54
+  },
+  {
+    "scene": 12,
+    "audioSrc": "audio/escena_12.mp3",
+    "beatStarts": [
+      0.0,
+      16.02,
+      31.44
+    ],
+    "beatDurs": [
+      14.99,
+      14.37,
+      22.78
+    ],
+    "dur": 56.19
+  },
+  {
+    "scene": 13,
+    "audioSrc": "audio/escena_13.mp3",
+    "beatStarts": [
+      0.0,
+      19.21,
+      44.84
+    ],
+    "beatDurs": [
+      18.18,
+      24.58,
+      29.54
+    ],
+    "dur": 76.36
+  },
+  {
+    "scene": 14,
+    "audioSrc": "audio/escena_14.mp3",
+    "beatStarts": [
+      0.0,
+      18.9,
+      39.22
+    ],
+    "beatDurs": [
+      17.87,
+      19.28,
+      16.54
+    ],
+    "dur": 57.73
+  },
+  {
+    "scene": 15,
+    "audioSrc": "audio/escena_15.mp3",
+    "beatStarts": [
+      0.0,
+      22.37,
+      45.88
+    ],
+    "beatDurs": [
+      21.34,
+      22.47,
+      17.5
+    ],
+    "dur": 67.66
+  }
+]
