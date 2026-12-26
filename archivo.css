@@ -18,6 +18,7 @@
   --sage: #74a383;
   --talavera: #5c92c4;
   --terracotta: #d4845a;
+  --bugambilia: #c97b96;
   --border-soft: rgba(229, 192, 123, 0.2);
   --border-strong: rgba(229, 192, 123, 0.45);
   --shadow-warm: 0 18px 46px rgba(0, 0, 0, 0.5);
@@ -498,6 +499,7 @@ button {
 .person-card[data-branch="balderas"] { --branch-color: var(--terracotta); }
 .person-card[data-branch="arteaga"] { --branch-color: var(--sage); }
 .person-card[data-branch="toledo_cuitzeo"] { --branch-color: var(--talavera); }
+.person-card[data-branch="artemia"] { --branch-color: var(--bugambilia); }
 
 .person-card-top {
   display: flex;

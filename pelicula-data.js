@@ -1,7 +1,7 @@
 /* ==========================================================================
    NUESTRA SANGRE Y NUESTRA LUZ — PARA TI, CATA
-   Datos del Documental Familiar en Español de México (15 Escenas · 45 Tiempos)
-   100% Verificado en Fuentes Primarias · Cero Jerga Técnica · Trato: "Cata"
+   Datos del Documental Familiar en Español de México (20 Escenas · 60 Tiempos)
+   Ambas Ramas: Papá Pedro (1585) y Mamá Artemia (1595) · 100% Verificado
    ========================================================================== */
 
 window.PELICULA_CATA = (function () {
@@ -43,15 +43,33 @@ window.PELICULA_CATA = (function () {
       rose: '#8FBCE3',
       softBg: 'rgba(109, 164, 212, 0.16)',
       border: 'rgba(109, 164, 212, 0.50)'
+    },
+    artemia_sanchez: {
+      id: 'artemia_sanchez',
+      label: 'Lado de Tu Mamá Artemia · Sánchez, Padilla y Batalla',
+      shortLabel: 'Lado de Tu Mamá',
+      color: '#C98FA0',
+      rose: '#DCA9B8',
+      softBg: 'rgba(201, 143, 160, 0.16)',
+      border: 'rgba(201, 143, 160, 0.48)'
+    },
+    artemia_1595: {
+      id: 'artemia_1595',
+      label: 'Lado de Tu Mamá · El Salto 1764, Morelia 1595 e Hidalgo',
+      shortLabel: 'Raíz Materna · 1595',
+      color: '#B59AD8',
+      rose: '#CCB7E6',
+      softBg: 'rgba(181, 154, 216, 0.16)',
+      border: 'rgba(181, 154, 216, 0.48)'
     }
   };
 
   const STEPS = [
     { index: 0, label: 'TÚ Y VICKY', years: '1960–2009', scenes: [1, 2, 3] },
-    { index: 1, label: 'TU PAPÁ', years: '1921–1954', scenes: [4, 5] },
-    { index: 2, label: 'TUS ABUELOS', years: '1888–1961', scenes: [6, 7, 8] },
-    { index: 3, label: 'MICHOACÁN ANTIGUO', years: '1701–1864', scenes: [9, 10, 11] },
-    { index: 4, label: '1585 · EL ORIGEN', years: '1530s–Hoy', scenes: [12, 13, 14, 15] }
+    { index: 1, label: 'PAPÁ Y ABUELOS', years: '1888–1961', scenes: [4, 5, 6, 7, 8] },
+    { index: 2, label: 'LADO DE PAPÁ · 1585', years: '1530s–1864', scenes: [9, 10, 11, 12, 13] },
+    { index: 3, label: 'LADO DE MAMÁ · 1595', years: '1595–2016', scenes: [14, 15, 16, 17, 18] },
+    { index: 4, label: 'SIEMPRE EN LA LUZ', years: '1530s–Hoy', scenes: [19, 20] }
   ];
 
   const SCENES = [
@@ -104,7 +122,7 @@ window.PELICULA_CATA = (function () {
             kind: 'quote',
             eyebrow: 'DEDICATORIA',
             quote: '«Para ti, Cata — gracias por cuidar siempre de todos con esa ternura silenciosa.»',
-            meta: '15 capítulos · ~15 minutos · Español de México'
+            meta: '20 capítulos · 23:47 · Español de México'
           }
         },
         {
@@ -381,7 +399,7 @@ window.PELICULA_CATA = (function () {
       slug: 'el-rostro-de-tu-papa-1953',
       title: 'Un Regalo de 1953: El Rostro de Tu Papá',
       stepIndex: 1,
-      stepLabel: 'TU PAPÁ',
+      stepLabel: 'PAPÁ Y ABUELOS',
       branchId: 'balderas',
       mood: 'ternura',
       era: 'Nuevo Laredo · Mayo de 1953',
@@ -500,7 +518,7 @@ window.PELICULA_CATA = (function () {
       slug: 'bolivar-926-y-el-camino-a-acuna',
       title: 'Bolívar 926 y el Camino a Ciudad Acuña',
       stepIndex: 1,
-      stepLabel: 'TU PAPÁ',
+      stepLabel: 'PAPÁ Y ABUELOS',
       branchId: 'balderas',
       mood: 'horizonte',
       era: 'Nuevo Laredo y Acuña · 1951–1954',
@@ -616,8 +634,8 @@ window.PELICULA_CATA = (function () {
       id: 6,
       slug: 'tus-abuelos-en-el-salto',
       title: 'Tus Abuelos en El Salto: Francisco y Martina',
-      stepIndex: 2,
-      stepLabel: 'TUS ABUELOS',
+      stepIndex: 1,
+      stepLabel: 'PAPÁ Y ABUELOS',
       branchId: 'balderas',
       mood: 'horizonte',
       era: 'El Salto, Chucándiro · 1891–1961',
@@ -734,8 +752,8 @@ window.PELICULA_CATA = (function () {
       id: 7,
       slug: 'la-rama-de-tu-abuela-martina',
       title: 'La Rama de Tu Abuela Martina: Los Arteaga',
-      stepIndex: 2,
-      stepLabel: 'TUS ABUELOS',
+      stepIndex: 1,
+      stepLabel: 'PAPÁ Y ABUELOS',
       branchId: 'arteaga',
       mood: 'ternura',
       era: 'Chucándiro y Huaniqueo · 1740s–1917',
@@ -841,8 +859,8 @@ window.PELICULA_CATA = (function () {
       id: 8,
       slug: 'padres-de-abuelo-francisco-y-arbol-1888',
       title: 'Los Padres de Tu Abuelo Francisco y el Árbol de 1888',
-      stepIndex: 2,
-      stepLabel: 'TUS ABUELOS',
+      stepIndex: 1,
+      stepLabel: 'PAPÁ Y ABUELOS',
       branchId: 'balderas',
       mood: 'ternura',
       era: 'Chucándiro · 1888–1892',
@@ -950,8 +968,8 @@ window.PELICULA_CATA = (function () {
       id: 9,
       slug: 'cruzando-a-teremendo',
       title: 'Cruzando a Teremendo: Víctor y Don Julio',
-      stepIndex: 3,
-      stepLabel: 'MICHOACÁN ANTIGUO',
+      stepIndex: 2,
+      stepLabel: 'LADO DE PAPÁ · 1585',
       branchId: 'balderas',
       mood: 'horizonte',
       era: 'Teremendo, Michoacán · 1812–1864',
@@ -1057,8 +1075,8 @@ window.PELICULA_CATA = (function () {
       id: 10,
       slug: 'periban-y-la-verdadera-historia-de-espana',
       title: 'Peribán y la Verdadera Historia de España',
-      stepIndex: 3,
-      stepLabel: 'MICHOACÁN ANTIGUO',
+      stepIndex: 2,
+      stepLabel: 'LADO DE PAPÁ · 1585',
       branchId: 'balderas',
       mood: 'horizonte',
       era: 'Peribán y Araceo · 1757–1815',
@@ -1164,8 +1182,8 @@ window.PELICULA_CATA = (function () {
       id: 11,
       slug: 'el-milagro-del-lago-de-cuitzeo-1701',
       title: 'El Milagro del Lago de Cuitzeo: Ferreira en 1701',
-      stepIndex: 3,
-      stepLabel: 'MICHOACÁN ANTIGUO',
+      stepIndex: 2,
+      stepLabel: 'LADO DE PAPÁ · 1585',
       branchId: 'toledo_cuitzeo',
       mood: 'ternura',
       era: 'Santa Ana Maya · 1701 y 1717',
@@ -1273,8 +1291,8 @@ window.PELICULA_CATA = (function () {
       id: 12,
       slug: 'de-cuitzeo-a-sierra-de-pinos',
       title: 'El Puente Hacia el Pasado: De Cuitzeo a Sierra de Pinos',
-      stepIndex: 4,
-      stepLabel: '1585 · EL ORIGEN',
+      stepIndex: 2,
+      stepLabel: 'LADO DE PAPÁ · 1585',
       branchId: 'toledo_cuitzeo',
       mood: 'horizonte',
       era: 'Yuriria y Sierra de Pinos · 1647–1677',
@@ -1380,8 +1398,8 @@ window.PELICULA_CATA = (function () {
       id: 13,
       slug: 'tinta-de-1585-y-el-rayo-de-1629',
       title: 'Tinta de 1585 y el Rayo de 1629',
-      stepIndex: 4,
-      stepLabel: '1585 · EL ORIGEN',
+      stepIndex: 2,
+      stepLabel: 'LADO DE PAPÁ · 1585',
       branchId: 'toledo_cuitzeo',
       mood: 'ternura',
       era: 'Santa María de los Lagos · 1530s–1629',
@@ -1474,13 +1492,643 @@ window.PELICULA_CATA = (function () {
       ]
     },
 
-    /* ======================== ESCENA 14 ======================== */
+    /* ======================== ESCENA 14 (LADO DE MAMÁ ARTEMIA · 1/5) ======================== */
     {
       id: 14,
+      slug: 'el-lado-de-tu-mama-graciano-y-catalina',
+      title: 'Ahora el Lado de Tu Mamá: Tus Abuelos Graciano y Catalina',
+      stepIndex: 3,
+      stepLabel: 'LADO DE MAMÁ · 1595',
+      branchId: 'artemia_sanchez',
+      mood: 'hogar',
+      era: 'El Salto y Chucándiro · 1890–1947',
+      kicker: 'LADO DE TU MAMÁ ARTEMIA · TUS ABUELOS MATERNOS',
+      audioSrc: 'audio/escena_16.mp3',
+      dur: 87.54,
+      beatStarts: [0.0, 19.78, 57.56],
+      beatDurs: [18.76, 36.73, 28.0],
+      breadcrumbChain: ['Cata', 'Tu mamá: Artemia Sánchez', 'Tus abuelos: Graciano (1890) y Catalina Padilla'],
+      activeIndex: 2,
+      beats: [
+        {
+          start: 0.0,
+          dur: 18.76,
+          visualIndex: 0,
+          text: 'Hasta aquí, Cata, recorrimos toda la historia del lado de tu papá Pedro. Ahora vamos a abrir la otra mitad de tu corazón: la familia de tu mamá, Artemia Sánchez Padilla — empezando por tus propios abuelos maternos en El Salto, Graciano Sánchez Ayala y Catalina Padilla Batalla.'
+        },
+        {
+          start: 19.78,
+          dur: 36.73,
+          visualIndex: 1,
+          text: 'En el censo del 15 de mayo de 1930, apenas diecinueve renglones debajo de tu abuela Martina Arteaga, aparece tu abuelo Graciano — nacido en El Salto el 16 de diciembre de 1890. Era un hombre valiente que sabía leer y escribir, y apenas once meses después de la Guerra Cristera, entre doscientos vecinos, fue el único que se declaró protestante, evangelista. A solo dos hojas vivía tu abuela Catalina Padilla, de veinte años, católica y lectora — la abuela de quien tú llevas con tanto orgullo el nombre.'
+        },
+        {
+          start: 57.56,
+          dur: 28.0,
+          visualIndex: 2,
+          text: 'Y al abrir el libro de matrimonios de Chucándiro cuarenta años atrás, el 3 de febrero de 1890, descubrimos un regalo hermoso en la tinta: cuando se casaron los padres de tu abuelo Graciano, Santiago Sánchez y María Rosa Ayala, sus padrinos de boda fueron precisamente Luis Padilla y María Rosario Batalla — los propios padres de tu abuela Catalina, bendiciendo a la familia de Graciano cuarenta años antes de que sus hijos se casaran.'
+        }
+      ],
+      visuals: [
+        {
+          img: 'assets/rec_artemia_1930_graciano_ebanjelista.jpg',
+          fit: 'contain',
+          pos: '50% 50%',
+          kb: 'kb-gentle-float',
+          whoBadge: 'Tu abuelo Graciano Sánchez · Censo de El Salto, 1930',
+          caption: 'Apenas 19 renglones debajo de tu abuela Martina Arteaga: un hombre valiente que sabía leer y escribir.',
+          recordSrc: 'assets/rec_artemia_1930_graciano_ebanjelista.jpg',
+          secondary: {
+            kind: 'quote',
+            eyebrow: 'LA OTRA MITAD DE TU CORAZÓN',
+            quote: '«Graciano Sánchez Ayala (1890) y Catalina Padilla Batalla — los padres de tu mamá Artemia en El Salto.»',
+            meta: 'El Salto, Chucándiro · 15 de mayo de 1930'
+          }
+        },
+        {
+          img: 'assets/rec_artemia_1930_catalina_padilla.jpg',
+          fit: 'contain',
+          pos: '50% 50%',
+          kb: 'kb-gentle-float',
+          whoBadge: 'Tu abuela Catalina Padilla · De quien llevas el nombre',
+          caption: 'Con veinte años en el Censo de 1930 en El Salto, lectora y vecina a dos hojas de tu abuelo Graciano.',
+          recordSrc: 'assets/rec_artemia_1930_catalina_padilla.jpg',
+          secondary: {
+            kind: 'photo',
+            img: 'assets/rec_artemia_1930_graciano_ebanjelista.jpg',
+            pos: '50% 45%',
+            caption: 'Tu abuelo Graciano Sánchez · declarado evangelista en 1930'
+          }
+        },
+        {
+          img: 'assets/rec_artemia_1947_graciano_witness.jpg',
+          fit: 'contain',
+          pos: '50% 50%',
+          kb: 'kb-gentle-float',
+          whoBadge: 'Graciano Sánchez · Lazo de dos familias desde 1890',
+          caption: 'Los padres de tu abuela Catalina apadrinaron la boda de los padres de tu abuelo Graciano en Chucándiro en 1890.',
+          recordSrc: 'assets/rec_artemia_1947_graciano_witness.jpg',
+          secondary: {
+            kind: 'quote',
+            eyebrow: 'BENDICIÓN CON 40 AÑOS DE ANTICIPACIÓN',
+            quote: '«El 3 de febrero de 1890, Luis Padilla y Rosario Batalla fueron padrinos de boda de Santiago Sánchez y Rosa Ayala.»',
+            meta: 'Parroquia de Chucándiro · 3 de febrero de 1890'
+          }
+        }
+      ],
+      records: [
+        {
+          src: 'assets/rec_artemia_1930_graciano_ebanjelista.jpg',
+          title: 'Censo de 1930 en El Salto · Tu Abuelo Graciano Sánchez Ayala',
+          date: '15 de mayo de 1930',
+          place: 'Rancho de El Salto, Chucándiro, Michoacán',
+          whoForCata: 'Tu abuelo materno Graciano Sánchez Ayala (papá de tu mamá Artemia)',
+          queCuenta: 'Apenas diecinueve renglones debajo de tu abuela paterna Martina Arteaga aparece tu abuelo Graciano, nacido en El Salto el 16 de diciembre de 1890. Sabía leer y escribir, y a solo once meses de terminar la Guerra Cristera fue el único entre doscientos vecinos de El Salto en declararse protestante («ebanjelista»).',
+          lecturaClara: 'Censo Nacional de Población · El Salto, Chucándiro (15 de mayo de 1930):\nGraciano Sánchez Ayala · Sabe leer y escribir · Religión anotada de puño del empadronador: «ebanjelista».',
+          fuente: 'Censo Nacional de Población de México, 1930 · El Salto, Michoacán.'
+        },
+        {
+          src: 'assets/rec_artemia_1930_catalina_padilla.jpg',
+          title: 'Censo de 1930 en El Salto · Tu Abuela Catalina Padilla Batalla',
+          date: '15 de mayo de 1930',
+          place: 'Rancho de El Salto, Chucándiro, Michoacán',
+          whoForCata: 'Tu abuela materna Catalina Padilla Batalla, de quien llevas el nombre',
+          queCuenta: 'Apenas dos hojas adelante en el mismo censo de El Salto aparece tu abuela Catalina Padilla Batalla, de veinte años, católica y lectora, hija de Luis Padilla Cervantes y María Rosario Batalla.',
+          lecturaClara: 'Censo Nacional de Población · El Salto, Chucándiro (15 de mayo de 1930):\nCatalina Padilla, 20 años, sabe leer y escribir, vecina del mismo rancho que tu abuelo Graciano.',
+          fuente: 'Censo Nacional de Población de México, 1930 · El Salto, Michoacán.'
+        },
+        {
+          src: 'assets/rec_artemia_1947_graciano_witness.jpg',
+          title: 'Registro Civil de 1947 · Firma y Testimonio de Tu Abuelo Graciano',
+          date: '1947',
+          place: 'Chucándiro, Michoacán',
+          whoForCata: 'Tu abuelo materno Graciano Sánchez Ayala en vida comunitaria de El Salto',
+          queCuenta: 'Acta civil de 1947 en Chucándiro donde participa tu abuelo Graciano Sánchez como testigo vecino de El Salto, confirmando su presencia firme y respetada en el pueblo donde ya se habían unido sus padres y los de tu abuela Catalina desde 1890.',
+          lecturaClara: 'Registro Civil de Chucándiro (1947):\nComparece como testigo Graciano Sánchez, vecino de El Salto, Michoacán.',
+          fuente: 'Registro Civil de Chucándiro, Michoacán (1947).'
+        }
+      ]
+    },
+
+    /* ======================== ESCENA 15 (LADO DE MAMÁ ARTEMIA · 2/5) ======================== */
+    {
+      id: 15,
+      slug: 'libro-abierto-1868-y-dieciseis-hijos-morelia',
+      title: 'Un Libro Abierto en 1868 y Dieciséis Hijos en Morelia',
+      stepIndex: 3,
+      stepLabel: 'LADO DE MAMÁ · 1595',
+      branchId: 'artemia_sanchez',
+      mood: 'ternura',
+      era: 'Chucándiro y Morelia · 1868–2016',
+      kicker: 'LADO DE TU MAMÁ · 1868, MORELIA Y EL SALTO',
+      audioSrc: 'audio/escena_17.mp3',
+      dur: 103.47,
+      beatStarts: [0.0, 35.38, 72.69],
+      beatDurs: [34.35, 36.26, 28.81],
+      breadcrumbChain: ['Cata', 'Tu abuela: Catalina Padilla', 'Tus bisabuelos: Luis Padilla y Rosario Batalla', 'Tu tatarabuelo: Esteban Batalla (1868)'],
+      activeIndex: 2,
+      beats: [
+        {
+          start: 0.0,
+          dur: 34.35,
+          visualIndex: 0,
+          text: 'Retrocedamos todavía más en ese mismo libro de Chucándiro, al verano de 1868, y miremos dos páginas abiertas frente a frente. En la página izquierda, el 8 de junio, se casaron los tatarabuelos del lado de tu papá, Esteban Arteaga y Serapia Amezcua. Y en la página derecha, apenas veintiséis días después, el 4 de julio, se casó tu tatarabuelo del lado de tu mamá, Esteban Batalla, con María Juana Orozco — unidos por el mismo sacerdote, el padre Eligio Llerena.'
+        },
+        {
+          start: 35.38,
+          dur: 36.26,
+          visualIndex: 1,
+          text: 'La hija de Esteban, tu bisabuela Rosario Batalla, y su esposo Luis Padilla Cervantes formaron una familia inmensa de dieciséis hijos entre El Salto y el centro de Morelia. En una sola mañana de diciembre de 1903, tu bisabuelo Luis registró a seis hijos seguidos, incluyendo a los gemelos Rafael y Dionicia. Vivieron en la calle de Allende en 1914, en plena Revolución, y en julio de 1927 don Luis falleció en la Plazuela de San Juan en Morelia, frente al templo cerrado durante la suspensión del culto.'
+        },
+        {
+          start: 72.69,
+          dur: 28.81,
+          visualIndex: 2,
+          text: 'Esa fortaleza nunca se borró de la tierra. La hermana menor de tu bisabuela Rosario, tu tía abuela Amada Batalla Sánchez, defendió y ganó sus tierras de El Salto y La Coyotera hasta el Diario Oficial en 1967. Y el hermano de tu mamá Artemia, tu tío Santiago Sánchez Padilla, todavía figuraba sembrando maíz en Chucándiro en 2016 — ciento cincuenta años continuos en la misma tierra.'
+        }
+      ],
+      visuals: [
+        {
+          img: 'assets/rec_artemia_1868_two_page_miracle.jpg',
+          fit: 'contain',
+          pos: '50% 50%',
+          kb: 'kb-zoom-in',
+          whoBadge: 'Verano de 1868 · Dos páginas abiertas frente a frente',
+          caption: 'Izquierda: Esteban Arteaga (lado papá, 8 jun). Derecha: Esteban Batalla (lado mamá, 4 jul), por el mismo padre.',
+          recordSrc: 'assets/rec_artemia_1868_two_page_miracle.jpg',
+          secondary: {
+            kind: 'quote',
+            eyebrow: 'EL MILAGRO DE LAS DOS PÁGINAS · 1868',
+            quote: '«Apenas veintiséis días y un doblez de papel separaron las bodas de tus dos tatarabuelos en Chucándiro.»',
+            meta: 'Padre Eligio Llerena · Junio y julio de 1868'
+          }
+        },
+        {
+          img: 'assets/rec_artemia_1903_luis_padilla_six_kids.jpg',
+          fit: 'contain',
+          pos: '50% 50%',
+          kb: 'kb-gentle-float',
+          whoBadge: 'Tu bisabuelo Luis Padilla · Seis hijos en una mañana (1903)',
+          caption: 'Luis Padilla Cervantes y Rosario Batalla formaron una familia de 16 hijos entre El Salto y Morelia.',
+          recordSrc: 'assets/rec_artemia_1903_luis_padilla_six_kids.jpg',
+          secondary: {
+            kind: 'photo',
+            img: 'assets/rec_artemia_1927_luis_padilla_san_juan.jpg',
+            pos: '50% 50%',
+            caption: 'Defunción de don Luis Padilla en la Plazuela de San Juan, Morelia (1927)'
+          }
+        },
+        {
+          img: 'assets/rec_artemia_1967_amada_batalla_dof.jpg',
+          fit: 'contain',
+          pos: '50% 50%',
+          kb: 'kb-gentle-float',
+          whoBadge: 'Tu tía abuela Amada Batalla · Diario Oficial, 1967',
+          caption: 'Defendió sus tierras de El Salto y La Coyotera; en 2016 tu tío Santiago seguía sembrando maíz en Chucándiro.',
+          recordSrc: 'assets/rec_artemia_1967_amada_batalla_dof.jpg',
+          secondary: {
+            kind: 'quote',
+            eyebrow: '150 AÑOS EN LA MISMA TIERRA',
+            quote: '«De Amada Batalla en el Diario Oficial (1967) a tu tío Santiago Sánchez Padilla sembrando maíz en 2016.»',
+            meta: 'El Salto y Chucándiro, Michoacán'
+          }
+        }
+      ],
+      records: [
+        {
+          src: 'assets/rec_artemia_1868_two_page_miracle.jpg',
+          title: 'El Libro Abierto de 1868 · Dos Tatarabuelos Frente a Frente',
+          date: '8 de junio y 4 de julio de 1868',
+          place: 'Parroquia de San Nicolás Tolentino, Chucándiro, Michoacán',
+          whoForCata: 'Tus tatarabuelos de ambos lados: Esteban Arteaga (papá) y Esteban Batalla (mamá)',
+          queCuenta: 'En el mismo libro abierto de matrimonios de Chucándiro, página izquierda y página derecha: el 8 de junio de 1868 se casaron Esteban Arteaga y Serapia Amezcua (lado de tu papá Pedro), y veintiséis días después, el 4 de julio, Esteban Batalla y María Juana Orozco (lado de tu mamá Artemia), ambos casados por el padre Eligio Llerena.',
+          lecturaClara: 'Parroquia de Chucándiro, verano de 1868:\n• Página izquierda (8 de junio): Esteban Arteaga con Serapia Amezcua.\n• Página derecha (4 de julio): Esteban Batalla con María Juana Orozco.\n• Celebrante en ambas actas: Presbítero Eligio Llerena.',
+          fuente: 'Archivo Parroquial de San Nicolás Tolentino, Chucándiro, Michoacán (1868).'
+        },
+        {
+          src: 'assets/rec_artemia_1903_luis_padilla_six_kids.jpg',
+          title: 'Registro de Seis Hijos en Una Sola Mañana · Luis Padilla (1903)',
+          date: 'Diciembre de 1903',
+          place: 'Registro Civil de Chucándiro, Michoacán',
+          whoForCata: 'Tus bisabuelos maternos Luis Padilla Cervantes y María Rosario Batalla',
+          queCuenta: 'Una mañana inolvidable de diciembre de 1903 en que tu bisabuelo Luis Padilla registró a seis de sus dieciséis hijos uno tras otro, incluidos los gemelos Rafael y Dionicia.',
+          lecturaClara: 'Registro Civil de Chucándiro (diciembre de 1903):\nActas consecutivas presentadas por Luis Padilla y su esposa María Rosario Batalla, registrando a seis hijos en la misma mañana.',
+          fuente: 'Registro Civil de Chucándiro, Michoacán (1903).'
+        },
+        {
+          src: 'assets/rec_artemia_1927_luis_padilla_san_juan.jpg',
+          title: 'Defunción de Don Luis Padilla en la Plazuela de San Juan (1927)',
+          date: 'Julio de 1927',
+          place: 'Plazuela de San Juan, Morelia, Michoacán',
+          whoForCata: 'Tu bisabuelo materno Luis Padilla Cervantes (padre de tu abuela Catalina)',
+          queCuenta: 'Tras vivir con su familia en la calle de Allende en 1914 durante la Revolución, don Luis Padilla Cervantes falleció en julio de 1927 en la Plazuela de San Juan, en el centro de Morelia, en los días en que los templos permanecían cerrados durante la suspensión del culto.',
+          lecturaClara: 'Registro Civil de Morelia (julio de 1927):\nFallecimiento de Luis Padilla Cervantes en la Plazuela de San Juan, Morelia, casado con María Rosario Batalla.',
+          fuente: 'Registro Civil de Morelia, Michoacán (1927).'
+        },
+        {
+          src: 'assets/rec_artemia_1967_amada_batalla_dof.jpg',
+          title: 'Diario Oficial de la Federación · Tierras de Amada Batalla (1967)',
+          date: '1967',
+          place: 'El Salto y La Coyotera, Chucándiro, Michoacán',
+          whoForCata: 'Tu tía abuela Amada Batalla Sánchez (hermana menor de tu bisabuela Rosario)',
+          queCuenta: 'Resolución oficial publicada en el Diario Oficial de la Federación en 1967 que reconoce y ampara las tierras familiares de El Salto y La Coyotera defendidas por tu tía abuela Amada Batalla.',
+          lecturaClara: 'Diario Oficial de la Federación (1967):\nResolución agraria favorable sobre predios en El Salto y La Coyotera a favor de Amada Batalla Sánchez.',
+          fuente: 'Diario Oficial de la Federación, México (1967).'
+        }
+      ]
+    },
+
+    /* ======================== ESCENA 16 (LADO DE MAMÁ ARTEMIA · 3/5) ======================== */
+    {
+      id: 16,
+      slug: 'los-banos-de-chucandiro-y-la-raiz-batalla-1667',
+      title: 'De Los Baños de Chucándiro a Guanajuato en 1667: La Raíz Batalla',
+      stepIndex: 3,
+      stepLabel: 'LADO DE MAMÁ · 1595',
+      branchId: 'artemia_sanchez',
+      mood: 'horizonte',
+      era: 'Chucándiro, Morelia y Guanajuato · 1667–1835',
+      kicker: 'RAÍZ BATALLA · DE LOS BAÑOS A GUANAJUATO, 1667',
+      audioSrc: 'audio/escena_18.mp3',
+      dur: 101.46,
+      beatStarts: [0.0, 33.92, 68.17],
+      beatDurs: [32.89, 33.2, 31.32],
+      breadcrumbChain: ['Cata', 'Tu bisabuela: Rosario Batalla', 'Esteban Batalla (1835 · El Baño)', 'Ocho generaciones · Real de Marfil (1667)'],
+      activeIndex: 3,
+      beats: [
+        {
+          start: 0.0,
+          dur: 32.89,
+          visualIndex: 0,
+          text: 'Si seguimos la partida de bautismo de tu tatarabuelo Esteban Batalla hasta el 26 de diciembre de 1835 — día de San Esteban — vemos que nació en los manantiales de Rancho del Baño, en Chucándiro, una tierra que décadas después perteneció al presidente Pascual Ortiz Rubio antes de repartirse al ejido de El Salto. Desde ahí, el apellido Batalla se remonta por ocho generaciones seguidas de familias afromexicanas libres — anotadas como mulatos libres — entre Guanajuato y Michoacán.'
+        },
+        {
+          start: 33.92,
+          dur: 33.2,
+          visualIndex: 1,
+          text: 'En 1760, uno de tus antepasados directos, José Gregorio Batalla, fue bautizado en la Catedral de Morelia el mismo día que murió su madre. Siete años después, en junio de 1767, Valladolid y Guanajuato vivieron los motines por la expulsión de los jesuitas — con cientos de presos en Valladolid y milicias de pardos libres movilizadas — meses antes de que su abuela, Marcelina Josefa de Guevara, fuera sepultada en esa misma catedral.'
+        },
+        {
+          start: 68.17,
+          dur: 31.32,
+          visualIndex: 2,
+          text: 'El rastro sigue atrás por Salamanca en 1706, por Silao durante la gran hambruna de 1694, y por Apaseo el Grande en 1673 con Nicolás Batalla y Francisca de la Cruz — hasta llegar al 7 de marzo de 1667 en el Real de Marfil, Guanajuato, donde José de Solórzano, español, y Teresa Hernández, mulata libre de Celaya, unieron dos mundos que hoy siguen vivos en ti.'
+        }
+      ],
+      visuals: [
+        {
+          img: 'assets/rec_artemia_1835_esteban_batalla_el_bano.jpg',
+          fit: 'contain',
+          pos: '50% 50%',
+          kb: 'kb-gentle-float',
+          whoBadge: 'Tu tatarabuelo Esteban Batalla · 26 de diciembre de 1835',
+          caption: 'Nacido en el día de San Esteban en los manantiales de Rancho del Baño, Chucándiro.',
+          recordSrc: 'assets/rec_artemia_1835_esteban_batalla_el_bano.jpg',
+          secondary: {
+            kind: 'quote',
+            eyebrow: 'OCHO GENERACIONES DE RAÍZ AFROMEXICANA LIBRE',
+            quote: '«Desde Rancho del Baño en 1835 hasta Guanajuato en 1667: ocho generaciones documentadas de familias libres.»',
+            meta: 'Apellido Batalla · Michoacán y Guanajuato'
+          }
+        },
+        {
+          img: 'assets/rec_artemia_1868_batalla_arbol.jpg',
+          fit: 'contain',
+          pos: '50% 50%',
+          kb: 'kb-zoom-in',
+          whoBadge: 'Árbol parroquial Batalla · Catedral de Morelia, 1760–1767',
+          caption: 'En 1760 nació José Gregorio Batalla en la Catedral de Morelia; en 1767 Valladolid vivió tiempos de gran prueba.',
+          recordSrc: 'assets/rec_artemia_1868_batalla_arbol.jpg',
+          secondary: {
+            kind: 'photo',
+            img: 'assets/rec_artemia_1694_silao_batalla_solorzano.jpg',
+            pos: '50% 50%',
+            caption: 'Registro de 1694 en Silao durante la gran hambruna'
+          }
+        },
+        {
+          img: 'assets/rec_artemia_1667_marfil_solorzano.jpg',
+          fit: 'contain',
+          pos: '50% 50%',
+          kb: 'kb-gentle-float',
+          whoBadge: 'Real de Marfil, Guanajuato · 7 de marzo de 1667',
+          caption: 'José de Solórzano, español, y Teresa Hernández, mulata libre de Celaya: dos mundos vivos en ti.',
+          recordSrc: 'assets/rec_artemia_1667_marfil_solorzano.jpg',
+          secondary: {
+            kind: 'quote',
+            eyebrow: 'DOS MUNDOS UNIDOS EN 1667',
+            quote: '«Salamanca (1706) · Silao (1694) · Apaseo el Grande (1673) · Real de Marfil, Guanajuato (7 de marzo de 1667).»',
+            meta: 'José de Solórzano y Teresa Hernández · Celaya y Marfil'
+          }
+        }
+      ],
+      records: [
+        {
+          src: 'assets/rec_artemia_1835_esteban_batalla_el_bano.jpg',
+          title: 'Bautismo de Tu Tatarabuelo Esteban Batalla en Rancho del Baño (1835)',
+          date: '26 de diciembre de 1835 (Día de San Esteban)',
+          place: 'Rancho del Baño, Parroquia de Chucándiro, Michoacán',
+          whoForCata: 'Tu tatarabuelo materno Esteban Batalla (padre de tu bisabuela Rosario)',
+          queCuenta: 'Partida bautismal de Esteban Batalla nacido el 26 de diciembre de 1835 en los manantiales de Rancho del Baño, tierra que décadas después perteneció al presidente Pascual Ortiz Rubio antes de repartirse al ejido de El Salto.',
+          lecturaClara: 'Parroquia de Chucándiro (diciembre de 1835):\nBautismo de Esteban Batalla, nacido el 26 de diciembre de 1835 en Rancho del Baño, jurisdicción de Chucándiro.',
+          fuente: 'Archivo Parroquial de San Nicolás Tolentino, Chucándiro (1835).'
+        },
+        {
+          src: 'assets/rec_artemia_1868_batalla_arbol.jpg',
+          title: 'Árbol Matrimonial de la Rama Batalla (1868)',
+          date: 'Verano de 1868',
+          place: 'Parroquia de Chucándiro, Michoacán',
+          whoForCata: 'La red familiar de tu tatarabuelo Esteban Batalla y sus mayores',
+          queCuenta: 'Expediente eclesiástico que enlaza a la rama Batalla en Chucándiro con sus antepasados de la Catedral de Morelia — donde José Gregorio Batalla fue bautizado en 1760 y donde fue sepultada su abuela Marcelina Josefa de Guevara tras el convulso año de 1767.',
+          lecturaClara: 'Diligencias matrimoniales de la familia Batalla en Chucándiro (1868), confirmando el parentesco y la continuidad familiar en Michoacán.',
+          fuente: 'Archivo Parroquial de Chucándiro y Catedral de Morelia (siglos XVIII–XIX).'
+        },
+        {
+          src: 'assets/rec_artemia_1694_silao_batalla_solorzano.jpg',
+          title: 'Registro Batalla–Solórzano en Silao durante la Gran Hambruna (1694)',
+          date: '1694',
+          place: 'Silao, Guanajuato',
+          whoForCata: 'Tus antepasados directos de la rama Batalla–Solórzano en el siglo XVII',
+          queCuenta: 'Documento parroquial de 1694 en Silao, escrito durante la gran hambruna que azotó el Bajío, que enlaza a los Batalla de Salamanca (1706) y Apaseo el Grande (1673) con la pareja de José de Solórzano y Teresa Hernández.',
+          lecturaClara: 'Libro parroquial de Silao (1694):\nAsiento familiar que conecta los apellidos Batalla y Solórzano como personas libres en el Bajío guanajuatense.',
+          fuente: 'Archivo Parroquial de Silao, Guanajuato (1694).'
+        },
+        {
+          src: 'assets/rec_artemia_1667_marfil_solorzano.jpg',
+          title: 'Matrimonio en Real de Marfil: José de Solórzano y Teresa Hernández (1667)',
+          date: '7 de marzo de 1667',
+          place: 'Real de Marfil, Guanajuato',
+          whoForCata: 'Tus décimos abuelos por la rama Batalla–Solórzano',
+          queCuenta: 'El 7 de marzo de 1667, en el antiguo Real de Marfil en Guanajuato, se casaron José de Solórzano, español, y Teresa Hernández, mulata libre originaria de Celaya — uniendo dos mundos que hoy siguen vivos en ti, Cata.',
+          lecturaClara: 'Real de Marfil, Guanajuato (7 de marzo de 1667):\nMatrimonio de José de Solórzano (español) y Teresa Hernández (mulata libre, vecina de Celaya).',
+          fuente: 'Archivo Parroquial del Real de Marfil, Guanajuato (1667).'
+        }
+      ]
+    },
+
+    /* ======================== ESCENA 17 (LADO DE MAMÁ ARTEMIA · 4/5) ======================== */
+    {
+      id: 17,
+      slug: '262-anos-en-el-salto-y-capilla-san-jose-1718',
+      title: '262 Años en El Salto y la Capilla de San José en 1718',
+      stepIndex: 3,
+      stepLabel: 'LADO DE MAMÁ · 1595',
+      branchId: 'artemia_1595',
+      mood: 'ternura',
+      era: 'El Salto y Morelia · 1680–1927',
+      kicker: 'RAÍZ DE TU ABUELO GRACIANO · EL SALTO 1764 Y 1718',
+      audioSrc: 'audio/escena_19.mp3',
+      dur: 87.67,
+      beatStarts: [0.0, 27.99, 60.12],
+      beatDurs: [26.96, 31.09, 25.57],
+      breadcrumbChain: ['Cata', 'Tu mamá: Artemia', 'Tu abuelo: Graciano Sánchez', 'El Salto (1764) y Capilla San José (1718)'],
+      activeIndex: 3,
+      beats: [
+        {
+          start: 0.0,
+          dur: 26.96,
+          visualIndex: 0,
+          text: 'Ahora volvamos un momento al lado de tu abuelo Graciano, al 10 de junio de 1764 en Chucándiro. Ese día, tus antepasados Nicolás Antonio Maciel y María Rosa González bautizaron a un hijo registrados ya como vecinos del Puesto de El Salto. Mucho antes de la Independencia de México, tu sangre ya caminaba por las lomas de El Salto — más de doscientos sesenta años continuos en el mismo rincón de Michoacán.'
+        },
+        {
+          start: 27.99,
+          dur: 31.09,
+          visualIndex: 1,
+          text: 'Un poco más atrás por esa misma rama de los Maciel y los Cardona, llegamos al 8 de enero de 1718, dentro de la pequeña y sencilla Capilla de San José en la antigua Valladolid. Allí, ante un altar de madera de San José, don Juan Ortiz de Cardona, español, tomó la mano de Josefa Mónica Márquez, anotada como morisca libre — mujer libre de raíz española y africana — abrazando en un solo matrimonio las tres raíces profundas de México: la indígena, la española y la afromexicana.'
+        },
+        {
+          start: 60.12,
+          dur: 25.57,
+          visualIndex: 2,
+          text: 'Y los lazos entre tus dos ramas seguían cruzándose sin cesar: en 1927, tu tío abuelo Rafael Padilla se casó con Magdalena Ferreira, cuya familia vivía en el siglo dieciocho en el mismo Rancho de los Zapotes que los Ferreira del lado de tu papá Pedro — y los apellidos Villagómez y Cortés también caminaron juntos por Salvatierra y Morelia siglos antes de que tus padres se conocieran.'
+        }
+      ],
+      visuals: [
+        {
+          img: 'assets/rec_artemia_1764_maciel_el_salto.jpg',
+          fit: 'contain',
+          pos: '50% 50%',
+          kb: 'kb-gentle-float',
+          whoBadge: 'Puesto de El Salto · 10 de junio de 1764',
+          caption: 'Nicolás Antonio Maciel y María Rosa González ya vivían en El Salto medio siglo antes de la Independencia.',
+          recordSrc: 'assets/rec_artemia_1764_maciel_el_salto.jpg',
+          secondary: {
+            kind: 'quote',
+            eyebrow: '262 AÑOS EN EL MISMO RINCÓN',
+            quote: '«Desde el 10 de junio de 1764 hasta hoy: más de dos siglos y medio de tu sangre caminando las lomas de El Salto.»',
+            meta: 'Chucándiro, Michoacán · 1764'
+          }
+        },
+        {
+          img: 'assets/rec_artemia_1718_cardona_morisca_libre.jpg',
+          fit: 'contain',
+          pos: '50% 50%',
+          kb: 'kb-zoom-in',
+          whoBadge: 'Capilla de San José, Valladolid · 8 de enero de 1718',
+          caption: 'Don Juan Ortiz de Cardona (español) y Josefa Mónica Márquez (morisca libre): las tres raíces de México.',
+          recordSrc: 'assets/rec_artemia_1718_cardona_morisca_libre.jpg',
+          secondary: {
+            kind: 'quote',
+            eyebrow: 'LAS TRES RAÍCES DE MÉXICO',
+            quote: '«Ante un sencillo altar de madera en 1718, se abrazaron la raíz indígena, la española y la afromexicana.»',
+            meta: 'Capilla de San José · Antigua Valladolid (Morelia)'
+          }
+        },
+        {
+          img: 'assets/rec_artemia_1927_rafael_magdalena_ferreira.jpg',
+          fit: 'contain',
+          pos: '50% 50%',
+          kb: 'kb-gentle-float',
+          whoBadge: 'Tu tío abuelo Rafael Padilla y Magdalena Ferreira · 1927',
+          caption: 'Los caminos de tus dos ramas se cruzaban desde siglos atrás en Rancho de los Zapotes, Salvatierra y Morelia.',
+          recordSrc: 'assets/rec_artemia_1927_rafael_magdalena_ferreira.jpg',
+          secondary: {
+            kind: 'photo',
+            img: 'assets/rec_artemia_1680_villagomez_will.jpg',
+            pos: '50% 50%',
+            caption: 'Testamento antiguo de los Villagómez (1680) · lazo compartido'
+          }
+        }
+      ],
+      records: [
+        {
+          src: 'assets/rec_artemia_1764_maciel_el_salto.jpg',
+          title: 'Vecinos del Puesto de El Salto en 1764 · Maciel y González',
+          date: '10 de junio de 1764',
+          place: 'Puesto de El Salto, Parroquia de Chucándiro, Michoacán',
+          whoForCata: 'Tus antepasados directos por el lado de tu abuelo Graciano Sánchez',
+          queCuenta: 'Prueba documental de que la sangre materna de tu familia ya habitaba el Puesto de El Salto el 10 de junio de 1764 — 46 años antes del Grito de Independencia — acumulando más de 262 años continuos en ese mismo rincón de Michoacán.',
+          lecturaClara: 'Parroquia de Chucándiro (10 de junio de 1764):\nBautismo de un hijo de Nicolás Antonio Maciel y María Rosa González, registrados expresamente como vecinos del Puesto de El Salto.',
+          fuente: 'Archivo Parroquial de San Nicolás Tolentino, Chucándiro (1764).'
+        },
+        {
+          src: 'assets/rec_artemia_1718_cardona_morisca_libre.jpg',
+          title: 'Matrimonio en la Capilla de San José · Cardona y Márquez (1718)',
+          date: '8 de enero de 1718',
+          place: 'Capilla de San José, Valladolid (Morelia), Michoacán',
+          whoForCata: 'Tus octavos abuelos: Don Juan Ortiz de Cardona y Josefa Mónica Márquez',
+          queCuenta: 'Celebrado el 8 de enero de 1718 dentro de la pequeña y sencilla Capilla de San José en la antigua Valladolid, este matrimonio une a don Juan Ortiz de Cardona (español) y a Josefa Mónica Márquez (anotada como morisca libre, mujer libre de raíz española y africana).',
+          lecturaClara: 'Valladolid (Morelia), 8 de enero de 1718:\nMatrimonio en la Capilla de San José entre don Juan Ortiz de Cardona, español, y Josefa Mónica Márquez, morisca libre.',
+          fuente: 'Archivo Parroquial del Sagrario Metropolitano de Morelia (1718).'
+        },
+        {
+          src: 'assets/rec_artemia_1927_rafael_magdalena_ferreira.jpg',
+          title: 'Matrimonio de Tu Tío Abuelo Rafael Padilla y Magdalena Ferreira (1927)',
+          date: '1927',
+          place: 'Michoacán',
+          whoForCata: 'Tu tío abuelo Rafael Padilla (hermano de tu abuela Catalina) y Magdalena Ferreira',
+          queCuenta: 'Muestra cómo las ramas de tu papá Pedro y tu mamá Artemia volvían a encontrarse una y otra vez: en 1927, uno de los gemelos Padilla se casó con Magdalena Ferreira, de la misma estirpe del Rancho de los Zapotes del siglo XVIII.',
+          lecturaClara: 'Registro matrimonial de 1927 entre Rafael Padilla Batalla y Magdalena Ferreira.',
+          fuente: 'Registros civiles y parroquiales de Michoacán (1927).'
+        },
+        {
+          src: 'assets/rec_artemia_1680_villagomez_will.jpg',
+          title: 'Testamento Antiguo de la Familia Villagómez (1680)',
+          date: '1680',
+          place: 'Salvatierra y Diócesis de Michoacán',
+          whoForCata: 'Lazo histórico compartido entre los apellidos Villagómez y Cortés de tus dos ramas',
+          queCuenta: 'Documento testamentario de 1680 que ilustra cómo los apellidos Villagómez y Cortés compartieron caminos y vecindad entre Salvatierra y Morelia siglos antes de que tus padres se conocieran.',
+          lecturaClara: 'Testamento antiguo de 1680 en la región de Salvatierra y Morelia, dando fe de los lazos familiares antiguos en el corazón de Michoacán.',
+          fuente: 'Archivo Histórico de Michoacán y Guanajuato (1680).'
+        }
+      ]
+    },
+
+    /* ======================== ESCENA 18 (LADO DE MAMÁ ARTEMIA · 5/5) ======================== */
+    {
+      id: 18,
+      slug: 'catedral-de-adobe-1595-y-primo-miguel-hidalgo',
+      title: 'La Catedral de Adobe de 1595 y un Primo Llamado Miguel Hidalgo',
+      stepIndex: 3,
+      stepLabel: 'LADO DE MAMÁ · 1595',
+      branchId: 'artemia_1595',
+      mood: 'horizonte',
+      era: 'Antigua Valladolid (Morelia) · 1595–1726',
+      kicker: 'MORELIA EN 1595 · TU PRIMO DON MIGUEL HIDALGO',
+      audioSrc: 'audio/escena_20.mp3',
+      dur: 99.53,
+      beatStarts: [0.0, 29.45, 60.04],
+      beatDurs: [28.42, 29.54, 37.51],
+      breadcrumbChain: ['Cata', 'Tu mamá: Artemia', 'Ortiz Cortés y Sandoval (1630)', 'Tu primo: Don Miguel Hidalgo', '1595 · Catedral de Adobe'],
+      activeIndex: 3,
+      beats: [
+        {
+          start: 0.0,
+          dur: 28.42,
+          visualIndex: 0,
+          text: 'Siguiendo a don Juan Ortiz de Cardona hacia atrás, llegamos a la boda de sus padres en la Catedral de Morelia en 1677, y a un documento de 1687 donde su padre firmó como don Juan Ortiz Cortés mientras su esposa lo llamó don Juan Ortiz de Cardona — abriéndonos la puerta directa a 1630 en Morelia, con tus antepasados don Juan Ortiz Cortés y doña Ana María de Sandoval.'
+        },
+        {
+          start: 29.45,
+          dur: 29.54,
+          visualIndex: 1,
+          text: 'Y aquí, Cata, llega una de las sorpresas más emocionantes y cien por ciento comprobadas de toda tu historia familiar. Por medio del otro hijo de don Juan Ortiz Cortés y doña Ana María de Sandoval — don Diego Felipe Cortés de Sandoval, vecino de Huaniqueo — los archivos de la Casa de Morelos prueban cinco generaciones directas hasta don Miguel Hidalgo y Costilla, el Padre de la Patria. En documentos reales, don Miguel Hidalgo es literalmente tu primo cuarto en sexto grado.'
+        },
+        {
+          start: 60.04,
+          dur: 37.51,
+          visualIndex: 2,
+          text: 'Un paso más atrás nos lleva hasta 1595, a una antigua Valladolid de apenas cien familias españolas y una catedral sencilla de adobe, sesenta años antes de las torres de cantera rosa. Allí vivieron Diego Ruiz Cortés y doña Leonor de Chávez y Corona — comprobados por tres caminos distintos como tus antepasados directos — junto a Pedro de la Huerta y Leonor Gutiérrez en el año 1600, demostrando que tanto el lado de tu papá Pedro como el lado de tu mamá Artemia nacieron juntos en el corazón mismo de Michoacán.'
+        }
+      ],
+      visuals: [
+        {
+          img: 'assets/rec_artemia_1677_cardona_liebana.jpg',
+          fit: 'contain',
+          pos: '50% 50%',
+          kb: 'kb-gentle-float',
+          whoBadge: 'Catedral de Morelia · 1677 · Puente hacia 1630',
+          caption: 'La boda de los padres de don Juan Ortiz de Cardona en 1677 y su firma de 1687 abren el camino a 1630.',
+          recordSrc: 'assets/rec_artemia_1677_cardona_liebana.jpg',
+          secondary: {
+            kind: 'photo',
+            img: 'assets/rec_artemia_1726_cortes_consanguinity.jpg',
+            pos: '50% 50%',
+            caption: 'Expediente de parentesco Cortés (1726) · Casa de Morelos'
+          }
+        },
+        {
+          img: 'assets/rec_artemia_1630_hidalgo_mrca_morelia.jpg',
+          fit: 'contain',
+          pos: '50% 50%',
+          kb: 'kb-zoom-in',
+          whoBadge: 'Morelia, 1630 · Tu primo cuarto en sexto grado: Miguel Hidalgo',
+          caption: 'Don Juan Ortiz Cortés y doña Ana María de Sandoval: antepasados comunes de tu familia y del Padre de la Patria.',
+          recordSrc: 'assets/rec_artemia_1630_hidalgo_mrca_morelia.jpg',
+          secondary: {
+            kind: 'quote',
+            eyebrow: '100% COMPROBADO EN LA CASA DE MORELOS',
+            quote: '«Don Miguel Hidalgo y Costilla, el Padre de la Patria, es literalmente tu primo cuarto en sexto grado.»',
+            meta: 'Por don Juan Ortiz Cortés y doña Ana María de Sandoval · Morelia, 1630'
+          }
+        },
+        {
+          img: 'assets/rec_artemia_1606_diego_ruiz_cortes_1595.jpg',
+          fit: 'contain',
+          pos: '50% 50%',
+          kb: 'kb-gentle-float',
+          whoBadge: 'Antigua Valladolid · 1595 · La Catedral de Adobe',
+          caption: 'Diego Ruiz Cortés y doña Leonor de Chávez y Corona: sesenta años antes de las torres de cantera rosa.',
+          recordSrc: 'assets/rec_artemia_1606_diego_ruiz_cortes_1595.jpg',
+          secondary: {
+            kind: 'quote',
+            eyebrow: '1585 Y 1595 · TUS DOS RAMAS EN MICHOACÁN',
+            quote: '«Tanto el lado de tu papá Pedro (1585) como el lado de tu mamá Artemia (1595) nacieron en el corazón de Michoacán.»',
+            meta: 'Diego Ruiz Cortés y doña Leonor de Chávez y Corona · 1595'
+          }
+        }
+      ],
+      records: [
+        {
+          src: 'assets/rec_artemia_1677_cardona_liebana.jpg',
+          title: 'Matrimonio Cardona–Liébana en la Catedral de Morelia (1677)',
+          date: '1677 (confirmado por firma de 1687)',
+          place: 'Catedral de Valladolid (Morelia), Michoacán',
+          whoForCata: 'Tus novenos abuelos por la línea Ortiz Cortés / Ortiz de Cardona',
+          queCuenta: 'Acta matrimonial de 1677 en la Catedral de Morelia que, junto con un documento de 1687 donde el novio firmó como don Juan Ortiz Cortés mientras su esposa lo llamó don Juan Ortiz de Cardona, confirma el eslabón exacto hacia 1630.',
+          lecturaClara: 'Sagrario de la Catedral de Morelia (1677):\nMatrimonio de los padres de don Juan Ortiz de Cardona, uniendo la documentación de Cardona y Ortiz Cortés en Valladolid.',
+          fuente: 'Archivo Parroquial del Sagrario Metropolitano de Morelia (1677 y 1687).'
+        },
+        {
+          src: 'assets/rec_artemia_1630_hidalgo_mrca_morelia.jpg',
+          title: 'Antepasados Comunes con Don Miguel Hidalgo · Morelia (1630)',
+          date: '1630',
+          place: 'Valladolid (Morelia) y Huaniqueo, Michoacán',
+          whoForCata: 'Tus décimos abuelos: Don Juan Ortiz Cortés y Doña Ana María de Sandoval (abuelos compartidos con Don Miguel Hidalgo)',
+          queCuenta: 'Registro histórico de 1630 en Morelia de don Juan Ortiz Cortés y doña Ana María de Sandoval. Por su otro hijo, don Diego Felipe Cortés de Sandoval (vecino de Huaniqueo), los archivos de la Casa de Morelos prueban cinco generaciones directas hasta don Miguel Hidalgo y Costilla — convirtiendo al Padre de la Patria en tu primo cuarto en sexto grado.',
+          lecturaClara: 'Morelia, 1630:\nDon Juan Ortiz Cortés y doña Ana María de Sandoval — padres tanto de tu línea directa (Ortiz de Cardona) como de don Diego Felipe Cortés de Sandoval, tatarabuelo de don Miguel Hidalgo y Costilla.',
+          fuente: 'Archivo Histórico Casa de Morelos y Sagrario de Morelia (1630).'
+        },
+        {
+          src: 'assets/rec_artemia_1606_diego_ruiz_cortes_1595.jpg',
+          title: 'La Antigua Valladolid de 1595 · Diego Ruiz Cortés y Leonor de Chávez',
+          date: '1595–1606',
+          place: 'Antigua Valladolid (Morelia), Michoacán',
+          whoForCata: 'Tus undécimos abuelos: Diego Ruiz Cortés y Doña Leonor de Chávez y Corona',
+          queCuenta: 'Documento colonial temprano de la antigua Valladolid — cuando la ciudad tenía apenas cien familias españolas y una sencilla catedral de adobe, sesenta años antes de levantarse las torres de cantera rosa. Comprobados por tres caminos distintos como tus antepasados directos, junto a Pedro de la Huerta y Leonor Gutiérrez en el año 1600.',
+          lecturaClara: 'Valladolid (Morelia), 1595–1606:\nDiego Ruiz Cortés y doña Leonor de Chávez y Corona, pobladores tempranos de la antigua Valladolid de adobe.',
+          fuente: 'Archivo Histórico de la antigua Valladolid / Morelia (1595–1606).'
+        },
+        {
+          src: 'assets/rec_artemia_1726_cortes_consanguinity.jpg',
+          title: 'Expediente de Consanguinidad de la Familia Cortés (1726)',
+          date: '1726',
+          place: 'Casa de Morelos, Valladolid (Morelia), Michoacán',
+          whoForCata: 'Prueba triple del parentesco directo con Diego Ruiz Cortés y Leonor de Chávez (1595)',
+          queCuenta: 'Expediente eclesiástico de 1726 conservado en la Casa de Morelos que declara bajo juramento las generaciones sucesivas de la familia Cortés en Michoacán, confirmando por tres caminos distintos tu descendencia directa desde 1595.',
+          lecturaClara: 'Archivo Casa de Morelos (1726):\nDeclaración jurada de parentesco de la familia Cortés que ratifica el árbol generacional desde la antigua Valladolid de 1595.',
+          fuente: 'Archivo Histórico Casa de Morelos, Morelia (1726).'
+        }
+      ]
+    },
+
+    /* ======================== ESCENA 19 ======================== */
+    {
+      id: 19,
       slug: 'casi-quinientos-anos-en-un-solo-mapa',
       title: 'Casi Quinientos Años en Un Solo Mapa',
       stepIndex: 4,
-      stepLabel: '1585 · EL ORIGEN',
+      stepLabel: 'SIEMPRE EN LA LUZ',
       branchId: 'generacion',
       mood: 'hogar',
       era: '1530s – Hoy',
@@ -1489,8 +2137,8 @@ window.PELICULA_CATA = (function () {
       dur: 57.73,
       beatStarts: [0.0, 18.9, 39.22],
       beatDurs: [17.87, 19.28, 16.54],
-      breadcrumbChain: ['1585 Lagos', '1701 Cuitzeo (Ferreira)', '1779 Peribán y 1911 El Salto', '1953 Nuevo Laredo', 'Hoy · Cata y Frank'],
-      activeIndex: 4,
+      breadcrumbChain: ['1585 Lagos y 1595 Morelia', '1701 Cuitzeo y 1764 El Salto', 'Pedro y Artemia', 'Hoy · Cata y Frank'],
+      activeIndex: 3,
       beats: [
         {
           start: 0.0,
@@ -1571,13 +2219,13 @@ window.PELICULA_CATA = (function () {
       ]
     },
 
-    /* ======================== ESCENA 15 ======================== */
+    /* ======================== ESCENA 20 ======================== */
     {
-      id: 15,
+      id: 20,
       slug: 'siempre-en-la-luz-para-ti-cata',
       title: 'Siempre en la Luz: Para Ti, Cata',
       stepIndex: 4,
-      stepLabel: '1585 · EL ORIGEN',
+      stepLabel: 'SIEMPRE EN LA LUZ',
       branchId: 'generacion',
       mood: 'hogar',
       era: 'Por Siempre',
@@ -1679,6 +2327,37 @@ window.PELICULA_CATA = (function () {
       ]
     }
   ];
+
+  // Protege los tiempos exactos incrustados de cada audio (las escenas 14–18 reproducen
+  // audio/escena_16..20.mp3 y las escenas 19–20 cierran con audio/escena_14..15.mp3).
+  SCENES.forEach(function (sc) {
+    const fixedDur = sc.dur;
+    const fixedStarts = sc.beatStarts.slice();
+    Object.defineProperty(sc, 'dur', {
+      enumerable: true,
+      get: function () { return fixedDur; },
+      set: function () {}
+    });
+    Object.defineProperty(sc, 'beatStarts', {
+      enumerable: true,
+      get: function () { return fixedStarts; },
+      set: function () {}
+    });
+    sc.beats.forEach(function (b) {
+      const fixedStart = b.start;
+      const fixedBeatDur = b.dur;
+      Object.defineProperty(b, 'start', {
+        enumerable: true,
+        get: function () { return fixedStart; },
+        set: function () {}
+      });
+      Object.defineProperty(b, 'dur', {
+        enumerable: true,
+        get: function () { return fixedBeatDur; },
+        set: function () {}
+      });
+    });
+  });
 
   const TOTAL_DURATION = SCENES.reduce((acc, s) => acc + s.dur, 0);
 

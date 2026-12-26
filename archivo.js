@@ -1,5 +1,5 @@
 /* ==========================================================================
-   ARCHIVO.JS — Interactividad del Árbol Familiar, Bóveda de 70 Documentos,
+   ARCHIVO.JS — Interactividad del Árbol Familiar, Bóveda de 95 Documentos,
    Recuerdos y Lector de Actas en Español para Cata
    ========================================================================== */
 
@@ -13,6 +13,7 @@
   var CATEGORY_ORDER = [
     'tu-familia',
     'tu-papa',
+    'mama-artemia',
     'tus-abuelos',
     'michoacan-antiguo',
     'origen-1585',
@@ -24,6 +25,7 @@
     { id: 'all', label: 'Todos' },
     { id: 'tu-familia', label: 'Tu Familia' },
     { id: 'tu-papa', label: 'Tu Papá (1921–1954)' },
+    { id: 'mama-artemia', label: 'Rama Mamá Artemia (1595–1967)' },
     { id: 'tus-abuelos', label: 'Tus Abuelos y Tíos' },
     { id: 'michoacan-antiguo', label: 'Michoacán Antiguo' },
     { id: 'origen-1585', label: '1585 · El Origen' },
@@ -31,7 +33,7 @@
     { id: 'lugares', label: 'Lugares' }
   ];
 
-  /* Construir arreglo ordenado de las 70 piezas documentales */
+  /* Construir arreglo ordenado de las 95 piezas documentales */
   var ALL_DOCS = Object.keys(DOCS_MAP).map(function (asset) {
     var item = DOCS_MAP[asset] || {};
     return {
@@ -239,6 +241,14 @@
         openAndScrollToTios();
       });
     }
+
+    /* Botón directo a Capítulo 8 (Rama Mamá Artemia) */
+    var jumpArtemiaBtn = $('btnJumpArtemia');
+    if (jumpArtemiaBtn) {
+      jumpArtemiaBtn.addEventListener('click', function () {
+        openAndScrollToArtemia();
+      });
+    }
   }
 
   function openAndScrollToTios() {
@@ -249,6 +259,16 @@
     if (trig) trig.setAttribute('aria-expanded', 'true');
     tiosCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
     setActiveNavTab('tios');
+  }
+
+  function openAndScrollToArtemia() {
+    var artemiaCard = $('cap-artemia');
+    if (!artemiaCard) return;
+    artemiaCard.classList.add('is-open');
+    var trig = artemiaCard.querySelector('.chapter-trigger');
+    if (trig) trig.setAttribute('aria-expanded', 'true');
+    artemiaCard.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    setActiveNavTab('arbol');
   }
 
   function findPersonById(personId) {
@@ -361,7 +381,7 @@
   }
 
   /* ========================================================================
-     4. BÓVEDA DE 70 DOCUMENTOS EN ESPAÑOL
+     4. BÓVEDA DE 95 DOCUMENTOS EN ESPAÑOL
      ======================================================================== */
   function renderVaultFilters() {
     var container = $('vaultFilters');
@@ -415,7 +435,7 @@
       grid.innerHTML =
         '<div class="empty-vault">' +
           '<p style="margin:0 0 8px;font-size:1.05rem;color:var(--linen);">No encontramos ningún documento con esa búsqueda.</p>' +
-          '<p style="margin:0;">Prueba con otro nombre o año (por ejemplo: Pedro, 1953, El Salto, Ferreira o 1585) o toca <strong>Todos</strong>.</p>' +
+          '<p style="margin:0;">Prueba con otro nombre o año (por ejemplo: Pedro, Graciano, Catalina, Hidalgo, El Salto, Ferreira o 1595) o toca <strong>Todos</strong>.</p>' +
         '</div>';
       return;
     }
@@ -752,6 +772,8 @@
     var hash = (window.location.hash || '').replace('#', '');
     if (hash === 'tios') {
       openAndScrollToTios();
+    } else if (hash === 'artemia' || hash === 'cap-artemia') {
+      openAndScrollToArtemia();
     } else if (hash === 'arbol' || hash === 'documentos' || hash === 'recuerdos') {
       setActiveNavTab(hash);
     }

@@ -33,6 +33,13 @@ window.ARBOL_CATA = {
       shortLabel: 'Rama Cuitzeo · 1585',
       color: '#5c92c4',
       accent: '#82b0dc'
+    },
+    artemia: {
+      id: 'artemia',
+      label: 'Rosa Bugambilia · Rama Mamá Artemia (1595–1967)',
+      shortLabel: 'Rama Mamá Artemia',
+      color: '#c97b96',
+      accent: '#e0a3b8'
     }
   },
 
@@ -223,23 +230,27 @@ window.ARBOL_CATA = {
         },
         {
           id: 'artemia-mama',
-          name: 'Tu mamá: Artemia Sánchez',
-          formalName: 'Artemia Sánchez',
-          relation: 'Tu mamá · Esposa de Pedro Balderas Arteaga',
-          dates: 'Madre de Benito, Vicky y Cata',
-          branch: 'generacion',
-          badge: 'Pilar del hogar',
-          summary: 'Esposa de tu papá Pedro y madre de Benito, Vicky y tuya. Presencia amorosa que ha sostenido a la familia a través de las décadas.',
-          chain: ['Cata', 'Tu mamá: Artemia Sánchez'],
+          name: 'Tu mamá: Artemia Sánchez Padilla',
+          formalName: 'Artemia Sánchez Padilla',
+          relation: 'Tu mamá · Hija de Graciano Sánchez Ayala y Catalina Padilla Batalla',
+          dates: 'De El Salto, Chucándiro a Ciudad Acuña · Casada con Pedro antes de enero de 1952',
+          branch: 'artemia',
+          badge: 'Rama Mamá Artemia · 1595–1967',
+          summary: 'Hija de tus abuelos Graciano Sánchez Ayala y Catalina Padilla Batalla, nacida en la tierra serrana de El Salto. Su linaje —hoy verificado con 25 documentos hasta 1595 y 1600— une Michoacán, Guanajuato y tu parentesco con don Miguel Hidalgo y Costilla.',
+          chain: ['Cata', 'Tu mamá: Artemia Sánchez Padilla'],
           story: [
-            'Artemia Sánchez unió su vida a la de José Pedro Balderas Arteaga y junto con él crió a sus tres hijos: Benito, Eduviges ("Vicky") y Cata.',
-            'Con respeto absoluto a la verdad familiar, aquí la honramos tal como consta en la historia viva de tu hogar, sin agregar fechas ni orígenes que no estén respaldados por un acta original.'
+            'Artemia Sánchez Padilla creció en el Rancho de El Salto, Chucándiro, hija de tu abuelo Graciano Sánchez Ayala —el único evangelista entre doscientos vecinos en 1930— y de tu abuela Catalina Padilla Batalla, mujer lectora de quien llevas el nombre, Cata.',
+            'Unió su vida a la de tu papá José Pedro Balderas Arteaga antes de enero de 1952 (cuando él ya constaba como casado en Nuevo Laredo) y juntos formaron un hogar lleno de entrega para sus tres hijos: Benito, Eduviges ("Vicky") y tú.',
+            'En el Capítulo 8 ("Rama Mamá Artemia") puedes recorrer con calma todo su linaje verificado: desde tus abuelos Graciano y Catalina y tus bisabuelos Luis Padilla y Rosario Batalla hasta los Maciel de El Salto (1764), los Batalla de Silao y Marfil (1667), tu parentesco con don Miguel Hidalgo y Costilla (1630) y la Valladolid de 1595.'
           ],
           highlights: [
+            'Hija de tus abuelos maternos Graciano Sánchez Ayala (n. 1890, El Salto) y Catalina Padilla Batalla (n. ~1909–1910, El Salto).',
             'Esposa de José Pedro Balderas Arteaga y madre de Benito, Vicky y Cata.',
-            'Confirmada en el recuerdo familiar y en la memoria de su hija Vicky (febrero de 2018).'
+            'Su rama materna está documentada paso a paso a lo largo de más de cuatro siglos (1595–1967) en el Capítulo 8.'
           ],
           docs: [
+            { asset: 'assets/rec_artemia_1930_graciano_ebanjelista.jpg', label: 'Tu abuelo Graciano Sánchez en el Censo de El Salto (1930)' },
+            { asset: 'assets/rec_artemia_1930_catalina_padilla.jpg', label: 'Tu abuela Catalina Padilla Batalla en El Salto (1930)' },
             { asset: 'assets/photo_Eduviges-Vicky-Ferreira_gallery_felicidad_group.jpg', label: 'Recuerdo familiar de Vicky y los suyos' }
           ]
         }
@@ -1105,6 +1116,230 @@ window.ARBOL_CATA = {
           ],
           docs: [
             { asset: 'assets/rec_1585_alonso_quesada_juana_bautista_lagos.jpg', label: 'Acta de boda de su hija Juana Bautista (1585)' }
+          ]
+        }
+      ]
+    },
+
+    /* ----------------------------------------------------------------------
+       CAPÍTULO 8 — RAMA MAMÁ ARTEMIA · SÁNCHEZ, PADILLA, BATALLA Y 1595
+       ---------------------------------------------------------------------- */
+    {
+      id: 'artemia',
+      number: 'Capítulo 8',
+      title: 'Rama Mamá Artemia · Sánchez, Padilla, Batalla y 1595',
+      era: '1595 – 1967 · El Salto, Chucándiro, Morelia, Silao, Marfil y la Valladolid de 1595',
+      branch: 'artemia',
+      defaultOpen: false,
+      intro: 'Ahora recorremos paso a paso el árbol completo de tu mamá Artemia Sánchez Padilla: desde tus abuelos Graciano y Catalina —de quien llevas el nombre— y el Milagro del Libro Abierto de 1868 hasta los 262 años en El Salto, las tres raíces de México en 1718, tu parentesco probado con don Miguel Hidalgo y Costilla (1630) y la Morelia de adobe de 1595.',
+      people: [
+        {
+          id: 'abuelos-graciano-catalina',
+          name: 'Tus abuelos maternos: Graciano Sánchez Ayala y Catalina Padilla Batalla',
+          formalName: 'Graciano Sánchez Ayala (n. 1890) × Catalina Padilla Batalla (n. ~1909–1910)',
+          relation: 'Tus abuelos maternos · Padres de tu mamá Artemia',
+          dates: '1890 – 1947+ · Rancho El Salto, Chucándiro',
+          branch: 'artemia',
+          badge: 'De ella llevas el nombre · 1930 y 1947',
+          summary: 'Tu abuelo Graciano fue el único evangelista entre 200 vecinos de El Salto en 1930 —escrito 19 renglones debajo de tu abuela Martina— y unió su vida a tu abuela Catalina, joven lectora de 20 años de quien llevas el nombre.',
+          chain: ['Cata', 'Tu mamá: Artemia Sánchez Padilla', 'Tus abuelos: Graciano Sánchez y Catalina Padilla'],
+          story: [
+            'Tu abuelo Graciano Sánchez Ayala nació el 16 de diciembre de 1890 en Rancho El Salto. En el censo nacional del 15 de mayo de 1930 —apenas once meses después de la Guerra Cristera y a solo diecinueve renglones de tu abuela paterna Martina Arteaga— declaró con valentía ser "Ebanjelista" (anotado a lápiz "Protestante"), siendo el único entre doscientos vecinos de la ranchería, además de saber leer y escribir.',
+            'A dos hojas censales vivía tu abuela Catalina Padilla Batalla, de 20 años, soltera, católica y también lectora, acompañando a su mamá viuda Rosario Batalla. De ella heredaste tu nombre, Cata. En septiembre de 1947, al fallecer en El Salto la hermana menor de Catalina (tu tía abuela Eleuteria Padilla), tu abuelo Graciano firmó como testigo presencial de la familia.'
+          ],
+          highlights: [
+            'Graciano Sánchez Ayala: nacido el 16 de diciembre de 1890 en El Salto; único evangelista en 200 vecinos en mayo de 1930 y testigo en El Salto el 15 de septiembre de 1947.',
+            'Catalina Padilla Batalla: nacida hacia 1909–1910 en El Salto; de 20 años y lectora en mayo de 1930; de ella llevas tu nombre.',
+            'En la hoja censal de 1930, apenas 19 renglones separaban la casa de tu abuela paterna Martina Arteaga del hogar de tu abuelo materno Graciano.'
+          ],
+          docs: [
+            { asset: 'assets/rec_artemia_1930_graciano_ebanjelista.jpg', label: 'Graciano en el Censo de El Salto (15 mayo 1930)' },
+            { asset: 'assets/rec_artemia_1930_catalina_padilla.jpg', label: 'Catalina Padilla Batalla en El Salto (15 mayo 1930)' },
+            { asset: 'assets/rec_artemia_1947_graciano_witness.jpg', label: 'Graciano como testigo en el sepelio de Eleuteria Padilla (1947)' }
+          ]
+        },
+        {
+          id: 'bisabuelos-sanchez-ayala-padilla-batalla',
+          name: 'Tus bisabuelos: Santiago Sánchez y Rosa Ayala · Luis Padilla y Rosario Batalla',
+          formalName: 'Santiago Sánchez Maciel (1866) × Rosa de la Luz Ayala (1868–1924) · Luis Padilla (~1857–1927) × Rosario Batalla (1871)',
+          relation: 'Tus cuatro bisabuelos maternos · El Salto, Teremendo y Morelia',
+          dates: '1857 – 1967 · Los padrinos de 1890 y 16 hijos',
+          branch: 'artemia',
+          badge: 'Padrinos en 1890 · 16 hijos',
+          summary: 'Cuarenta años antes de que Graciano se casara con Catalina, los papás de ella (Luis Padilla y Rosario Batalla) fueron padrinos en la boda de los papás de él (Santiago Sánchez y Rosa Ayala).',
+          chain: ['Cata', 'Tus abuelos: Graciano y Catalina', 'Tus bisabuelos: Sánchez–Ayala y Padilla–Batalla'],
+          story: [
+            'Por el lado de tu abuelo Graciano, su padre José Sacramento Santiago Sánchez Maciel nació en El Salto el 25 de noviembre de 1866 y se casó el 3 de febrero de 1890 con tu bisabuela Rosa de la Luz Ayala Ramírez (nacida en Rancho Tiristarán, Teremendo, el 4 de septiembre de 1868 y fallecida en El Salto en septiembre de 1924) —la verdadera madre biológica de Graciano y sus siete hermanos, distinta de Epifania Palomares, con quien Santiago casó en segundas nupcias en 1925.',
+            'Por el lado de tu abuela Catalina, tus bisabuelos José Luis Padilla Cervantes y María Leocadia Rosario Batalla Sánchez (nacida en El Salto el 12 de diciembre de 1871) criaron dieciséis hijos entre El Salto y Morelia: el 29 de diciembre de 1903 Luis registró a seis de ellos en una sola mañana —incluidos los gemelos Rafael y Dionicia—, se casaron civilmente en Morelia en julio de 1924 tras 34 años juntos, y Luis falleció el 10 de julio de 1927 en Plazuela de San Juan #73 en plena suspensión del culto.',
+            'Apenas cinco semanas después, el gemelo Rafael Padilla Batalla se casó en Morelia con Magdalena Ferreira, conectada por seis generaciones verificadas al Rancho de los Zapotes en Santa Ana Maya junto a los hijos de tu noveno abuelo Adriano de Ferreyra. Y en 1967, la hermana menor de Rosario —tu tía abuela Amada Batalla Sánchez— defendió con éxito en el Diario Oficial sus tierras de El Salto y La Coyotera.'
+          ],
+          highlights: [
+            'El 3 de febrero de 1890, Luis Padilla y Rosario Batalla fueron padrinos de boda de Santiago Sánchez y Rosa Ayala.',
+            'Rosa de la Luz Ayala Ramírez (1868–1924) es la madre biológica confirmada de tu abuelo Graciano.',
+            'El 29 de diciembre de 1903, Luis Padilla registró a seis hijos en una sola mañana en Chucándiro, incluidos los gemelos Rafael y Dionicia.',
+            'Rafael Padilla casó en agosto de 1927 con Magdalena Ferreira (6 generaciones verificadas hasta Rancho de los Zapotes, Santa Ana Maya).'
+          ],
+          docs: [
+            { asset: 'assets/rec_artemia_1868_rosa_ayala_bap.jpg', label: 'Bautismo de tu bisabuela Rosa de la Luz Ayala (1868)' },
+            { asset: 'assets/rec_artemia_1871_rosario_batalla_bap.jpg', label: 'Bautismo de tu bisabuela Rosario Batalla (1871)' },
+            { asset: 'assets/rec_artemia_1903_luis_padilla_six_kids.jpg', label: 'Luis Padilla registrando seis hijos en una mañana (1903)' },
+            { asset: 'assets/rec_artemia_1924_padilla_morelia_wedding.jpg', label: 'Boda civil de Luis y Rosario en Morelia (1924)' },
+            { asset: 'assets/rec_artemia_1927_luis_padilla_san_juan.jpg', label: 'Defunción de Luis Padilla en Plazuela de San Juan #73 (1927)' },
+            { asset: 'assets/rec_artemia_1927_rafael_magdalena_ferreira.jpg', label: 'Boda de Rafael Padilla y Magdalena Ferreira (1927)' },
+            { asset: 'assets/rec_artemia_1967_amada_batalla_dof.jpg', label: 'Tu tía abuela Amada Batalla en el Diario Oficial (1967)' }
+          ]
+        },
+        {
+          id: 'tatarabuelos-batalla-padilla-sanchez',
+          name: 'Tus tatarabuelos: Esteban Batalla, Pablo Padilla y el Milagro del Libro Abierto (1868)',
+          formalName: 'Esteban Batalla (1835–1894) × Juana Orozco/Sánchez · Pablo Padilla (1826–1865) × Toribia Cervantes · Antonio Sánchez (1832) × María Maciel',
+          relation: 'Tus tatarabuelos maternos · Chucándiro, Rancho del Baño y Huandacareo',
+          dates: '1826 – 1894 · Frente a frente en el mismo libro de 1868',
+          branch: 'artemia',
+          badge: 'El Milagro del Libro Abierto · 1868',
+          summary: 'Al abrir el libro matrimonial de Chucándiro de 1868, tus tatarabuelos del lado de tu papá (Esteban Arteaga y Serapia Amezcua) están en la hoja izquierda y tu tatarabuelo del lado de tu mamá (Esteban Batalla) en la hoja derecha, casados por el mismo sacerdote.',
+          chain: ['Cata', 'Tus bisabuelos maternos', 'Tus tatarabuelos: Batalla (1835), Padilla (1826) y Sánchez (1832)'],
+          story: [
+            'Tu tatarabuelo José Esteban Batalla Herrera nació el 26 de diciembre de 1835 (día de San Esteban) en los manantiales de Rancho del Baño, Chucándiro. Cuando se casó el 4 de julio de 1868 con María Modesta Juana de Jesús Orozco (conocida como Juana Sánchez), su partida quedó escrita frente a frente —26 días después— de la boda de tus tatarabuelos paternos Esteban Arteaga y Serapia Amezcua, ambas celebradas por el padre Eligio Llerena.',
+            'Para aquella boda de 1868 se dibujó a mano un árbol de parentesco que demostró que María Antonia Arredondo y María Arredondo eran hermanas carnales, haciendo de sus padres Joseph Redondo y María Antonia de Estrada (1770/1785) dobles séptimos abuelos tuyos.',
+            'En la misma generación caminan tus tatarabuelos José Pablo Marcelino Padilla Raya (bautizado el 8 de junio de 1826 en Huandacareo, anotado "Español" de Arroyo Blanco, casado en 1854 con María Toribia Cervantes) y José Antonio Sánchez Errejón (nacido en El Salto en 1832, cuya rama sube mediante el árbol a mano de 1884 hasta Petronila y Matías Sánchez en los años 1770).'
+          ],
+          highlights: [
+            'El Milagro del Libro Abierto (8 jun. y 4 jul. 1868): Esteban Arteaga × Serapia Amezcua (izq.) y Esteban Batalla × María Juana Orozco (der.), casados por el mismo padre Eligio Llerena.',
+            'Árbol a mano de junio de 1868: prueba que las hermanas María Antonia y María Arredondo unen dos veces a tu línea con Joseph Redondo y María Antonia de Estrada.',
+            'José Esteban Batalla Herrera: nacido el 26 de diciembre de 1835 en Rancho del Baño, Chucándiro.',
+            'José Pablo Marcelino Padilla Raya: bautizado el 8 de junio de 1826 en Huandacareo como "Español" de Arroyo Blanco; árbol a mano de 1884 remonta a los Sánchez a los años 1770.'
+          ],
+          docs: [
+            { asset: 'assets/rec_artemia_1868_two_page_miracle.jpg', label: 'El Milagro del Libro Abierto en Chucándiro (1868)' },
+            { asset: 'assets/rec_artemia_1868_batalla_arbol.jpg', label: 'Árbol dibujado a mano de las hermanas Arredondo (1868)' },
+            { asset: 'assets/rec_artemia_1835_esteban_batalla_el_bano.jpg', label: 'Bautismo de Esteban Batalla en Rancho del Baño (1835)' },
+            { asset: 'assets/rec_artemia_1826_pablo_padilla_espanol.jpg', label: 'Bautismo de Pablo Padilla, Español de Arroyo Blanco (1826)' },
+            { asset: 'assets/rec_artemia_1884_sanchez_arbol.jpg', label: 'Árbol a mano de la familia Sánchez hasta ~1770 (1884)' }
+          ]
+        },
+        {
+          id: 'batalla-solorzano-1667',
+          name: 'La travesía Batalla y Solórzano: de Marfil y Silao hasta El Salto (1667–1785)',
+          formalName: 'Nicolás Batalla × Francisca de la Cruz · José de Solórzano × Teresa Hernández → Salvador Batalla × Margarita de Solórzano (1694)',
+          relation: 'Tus 9.os y 10.os abuelos · Ocho generaciones seguidas del apellido Batalla',
+          dates: '1667 – 1785 · Real de Marfil, Celaya, Apaseo, Silao, Salamanca y Morelia',
+          branch: 'artemia',
+          badge: '1667 · Real de Marfil y Silao',
+          summary: 'Ocho generaciones consecutivas del apellido Batalla unen las haciendas mineras y agrícolas de Guanajuato (1667–1706) con la Catedral de Morelia, Teremendo, Rancho del Baño y El Salto.',
+          chain: ['Cata', 'Tu tatarabuelo: Esteban Batalla (1835)', 'Tus 9.os y 10.os abuelos: Batalla y Solórzano (1667–1694)'],
+          story: [
+            'Siguiendo hacia atrás el apellido de tu bisabuela Rosario Batalla, las actas recorren ocho generaciones completas desde El Salto y Rancho del Baño hasta el Guanajuato del siglo XVII: Juan José Pablo Batalla → José Felipe Neri Batalla (Teremendo, 1789) → José Gregorio Batalla (Catedral de Morelia, 1760) → Carlos José Batalla (Salamanca, 1732) → Melchor de los Reyes Batalla (Salamanca, 1706; su esposa Marcelina Josefa de Guevara fue sepultada en la Catedral de Morelia en 1768).',
+            'En febrero de 1694 en Silao, durante los años de escasez en el Bajío, queda registrada la unión de tus novenos abuelos Salvador de la Cruz Batalla y Margarita de Solórzano, nombrando a las dos parejas de tus décimos abuelos: Nicolás Batalla y Francisca de la Cruz (documentados en Apaseo en 1673) y José de Solórzano —español— junto a Teresa Hernández —mulata libre—, vecinos de Celaya registrados en el Real de Marfil el 7 de marzo de 1667.'
+          ],
+          highlights: [
+            '7 de marzo de 1667 (Real de Marfil, Guanajuato): José de Solórzano (español) y Teresa Hernández (mulata libre), vecinos de la Ciudad de Celaya.',
+            '28 de febrero de 1694 (Silao): Salvador de la Cruz Batalla (hijo de Nicolás Batalla y Francisca de la Cruz) y Margarita de Solórzano (hija de José de Solórzano y Teresa Hernández).',
+            'Ocho generaciones continuas del apellido Batalla desde 1673 hasta tu bisabuela Rosario Batalla (1871).'
+          ],
+          docs: [
+            { asset: 'assets/rec_artemia_1667_marfil_solorzano.jpg', label: 'José de Solórzano y Teresa Hernández en Real de Marfil (1667)' },
+            { asset: 'assets/rec_artemia_1694_silao_batalla_solorzano.jpg', label: 'Unión Batalla y Solórzano en Silao (28 feb. 1694)' }
+          ]
+        },
+        {
+          id: 'maciel-el-salto-1764',
+          name: '262 años en la misma tierra: Nicolás Antonio Maciel en El Salto (1764)',
+          formalName: 'Nicolás Antonio Maciel (n. ~1714) × María Rosa González',
+          relation: 'Tus 5.os abuelos · Raíz más antigua verificada sobre el suelo de El Salto',
+          dates: 'Casados el 15 de junio de 1762 · En El Salto el 10 de junio de 1764',
+          branch: 'artemia',
+          badge: 'El Salto desde 1764 · 262 años',
+          summary: 'Más de un siglo antes de que naciera tu bisabuelo Santiago Sánchez, tus quintos abuelos Nicolás Antonio Maciel y María Rosa González ya vivían en el "Puesto de El Salto".',
+          chain: ['Cata', 'Tu tatarabuela: María Maciel (m. 1887)', 'Tus 5.os abuelos: Nicolás Antonio Maciel (El Salto, 1764)'],
+          story: [
+            'Casados el 15 de junio de 1762 en Chucándiro, tus quintos abuelos Nicolás Antonio Maciel y María Rosa González aparecen el 10 de junio de 1764 viviendo ya en el "Puesto de El Salto" —la prueba más antigua de que tu sangre ha pisado esa misma tierra serrana por más de doscientos sesenta años continuos.',
+            'De ellos nació tu cuarto abuelo don Francisco Maciel, quien el 16 de mayo de 1821 se casó con doña María Gertrudis Cardona (anotados ambos como "Españoles del Rancho del Salto"), padres de tu tatarabuela María Maciel.'
+          ],
+          highlights: [
+            '10 de junio de 1764: registrados expresamente en el Puesto de El Salto, Chucándiro.',
+            'Nicolás Antonio Maciel (nacido hacia 1714) figura como mestizo en 1762–1764 y mulato libre en 1767, reflejando la historia real del Michoacán virreinal.',
+            'Enlaza directo con la boda de 1821 de don Francisco Maciel y doña María Gertrudis Cardona en El Salto.'
+          ],
+          docs: [
+            { asset: 'assets/rec_artemia_1764_maciel_el_salto.jpg', label: 'Nicolás Antonio Maciel en el Puesto de El Salto (10 jun. 1764)' }
+          ]
+        },
+        {
+          id: 'cardona-liebana-villagomez-santoyo',
+          name: 'Las tres raíces de México: Ortiz de Cardona, Liébana, Santoyo y Villagómez (1642–1726)',
+          formalName: 'Juan Ortiz de Cardona × Josefa Mónica Márquez (1718) · Juan Hortiz de Cardona × Gerónima de Liébana (1677) · Bernardo de Bribiescas × Catarina Cortés (1726)',
+          relation: 'Tus 7.os, 8.os y 9.os abuelos · Valladolid, Huaniqueo, Irapuato y Salvatierra',
+          dates: '1642 – 1726 · Las dos ramas de tu abuelo Graciano se cruzan',
+          branch: 'artemia',
+          badge: '1642–1726 · Tres raíces unidas',
+          summary: 'Un puente extraordinario en la historia de tu abuelo Graciano: en la Capilla de San José de Valladolid (1718) se unieron un español y una mujer morisca libre, y la dispensa de 1726 demuestra que las dos ramas de Graciano vuelven a encontrarse en Morelia.',
+          chain: ['Cata', 'Tu abuelo: Graciano Sánchez Ayala', 'Tus 7.os–9.os abuelos: Cardona (1718/1677), Bribiescas (1726), Santoyo (1642)'],
+          story: [
+            'Por el lado paterno de tu abuelo Graciano, el 8 de enero de 1718 en la Capilla de San José de Valladolid se casaron tus séptimos abuelos don Juan Ortiz de Cardona (español) y Josefa Mónica Márquez (morisca libre), abrazando en un solo matrimonio las raíces española, indígena y afrodescendiente de México. Los padres de él —tus octavos abuelos don Juan Hortiz de Cardona y doña Gerónima de Liébana (española natural de Huaniqueo)— se habían casado en la Catedral de Morelia el 17 de enero de 1677.',
+            'Por el lado materno de tu abuelo Graciano (Ayala–Ramírez), la dispensa de febrero de 1726 para don Bernardo de Bribiescas y doña Catarina Cortés prueba que los hermanos don Andrés y don Felipe Cortés (hijos de don Manuel Ruiz Cortés) entrelazaron dos veces la rama de tu bisabuela Rosa Ayala con la misma familia de 1595. Allí mismo florecen tus novenos abuelos Bernardo de Bribiesca (Pénjamo) y doña Feliciana de Mayorga y Santoyo (bautizada en Irapuato el 21 de junio de 1642), así como los Villagómez de Salvatierra —que convivieron de cerca como padrinos y testigos con los hijos de Dionicia de Castilleja del testamento de 1680, del lado de tu papá Pedro.'
+          ],
+          highlights: [
+            '8 de enero de 1718 (Capilla de San José, Valladolid): don Juan Ortiz de Cardona (español) × Josefa Mónica Márquez (morisca libre).',
+            '17 de enero de 1677 (Catedral de Morelia): don Juan Hortiz de Cardona × doña Gerónima de Liébana (natural de Huaniqueo).',
+            'Febrero de 1726: dispensa de 3.º grado entre don Bernardo de Bribiescas y doña Catarina Cortés que enlaza tres rutas hacia 1595.',
+            '21 de junio de 1642 (Irapuato): bautismo de doña Feliciana de Mayorga y Santoyo; 12 de mayo de 1680: testamento de Dionicia de Castilleja (Villagómez).'
+          ],
+          docs: [
+            { asset: 'assets/rec_artemia_1718_cardona_morisca_libre.jpg', label: 'Matrimonio Ortiz de Cardona y Josefa Mónica Márquez (1718)' },
+            { asset: 'assets/rec_artemia_1677_cardona_liebana.jpg', label: 'Matrimonio Cardona–Liébana en la Catedral de Morelia (1677)' },
+            { asset: 'assets/rec_artemia_1726_cortes_consanguinity.jpg', label: 'Dispensa de 1726 que confirma tres rutas a 1595' },
+            { asset: 'assets/rec_artemia_1642_feliciana_santoyo.jpg', label: 'Bautismo de doña Feliciana de Mayorga y Santoyo (1642)' },
+            { asset: 'assets/rec_artemia_1680_villagomez_will.jpg', label: 'Testamento de Dionicia de Castilleja · Villagómez (1680)' }
+          ]
+        },
+        {
+          id: 'hidalgo-parentesco-1630',
+          name: 'Don Juan Ortiz Cortés y Doña Ana María de Sandoval (1630) · Parentesco con don Miguel Hidalgo y Costilla',
+          formalName: 'Don Juan Ortiz Cortés "el Viejo" × Doña Ana María (Ana Mayor) de Sandoval',
+          relation: 'Tus 10.os abuelos (once generaciones antes que tú) · Antepasados comunes con el Padre de la Patria',
+          dates: 'Documentados el 11 de mayo de 1630 · Catedral de Morelia y Valle de Tarímbaro',
+          branch: 'artemia',
+          badge: 'Don Miguel Hidalgo · Tu primo cuarto en sexto grado',
+          summary: 'Los libros de la Catedral de Morelia (1630) y las dispensas de 1679 y 1691 prueban paso a paso que compartes a estos abuelos directos con don Miguel Hidalgo y Costilla: el Padre de la Patria es tu primo cuarto en sexto grado.',
+          chain: ['Cata', 'Don Juan Ortiz Cortés "el Mozo" (1655)', 'Tus 10.os abuelos: Don Juan Ortiz Cortés y Doña Ana María de Sandoval (1630) · Hidalgo'],
+          story: [
+            'El 11 de mayo de 1630, en el Sagrario de la Catedral de Morelia, tus décimos abuelos don Juan Ortiz Cortés "el Viejo" y doña Ana María (Ana Mayor) de Sandoval —vecinos del Valle de Tarímbaro— figuraron como padrinos de velación de su hermano Álvaro Cortés.',
+            'Las dispensas de Morelia (1679) y Huaniqueo (1691) prueban que tuvieron por hijos legítimos a dos hermanos carnales: tu noveno abuelo don Juan Ortiz Cortés "el Mozo" (quien firmaba también Ortiz de Cardona, casado en Zamora en 1655 con Mariana Pérez de Garfias) y don Diego Felipe Cortés de Sandoval (establecido en la Hacienda de Sindurio, Huaniqueo).',
+            'Desde don Diego Felipe Cortés de Sandoval, los documentos del Archivo Casa de Morelos trazan cinco pasos exactos hasta la Independencia de México: doña Elena Cortés Enríquez de Silva (1700) → doña Joaquina de Villaseñor y Cortés (1726) → doña Ana María Gallaga y Villaseñor (casada en 1750 con don Cristóbal Hidalgo y Costilla) → don Miguel Hidalgo y Costilla (nacido el 8 de mayo de 1753), tu primo cuarto en sexto grado.'
+          ],
+          highlights: [
+            '11 de mayo de 1630 (Sagrario de la Catedral de Morelia): don Juan Ortiz Cortés "el Viejo" y doña Ana María de Sandoval, vecinos del Valle de Tarímbaro.',
+            'Sus hijos fueron hermanos carnales: tu noveno abuelo don Juan Ortiz Cortés "el Mozo" y don Diego Felipe Cortés de Sandoval (antepasado de Hidalgo).',
+            'Don Miguel Hidalgo y Costilla —quien además fue rector del mismo Colegio de San Nicolás (UMSNH) donde tú y Vicky estudiaron— es tu primo cuarto en sexto grado.'
+          ],
+          docs: [
+            { asset: 'assets/rec_artemia_1630_hidalgo_mrca_morelia.jpg', label: 'Don Juan Ortiz Cortés y Doña Ana María de Sandoval (11 mayo 1630)' }
+          ]
+        },
+        {
+          id: 'diego-ruiz-cortes-1595-huerta-1600',
+          name: 'La Valladolid de adobe (1595–1600): Diego Ruiz Cortés y Doña Leonor de Chávez · Pedro de la Huerta y Leonor Gutiérrez',
+          formalName: 'Diego Ruiz Cortés × Doña Leonor de Chávez y Corona (1595–1606) · Pedro de la Huerta × Leonor Gutiérrez (1600)',
+          relation: 'Tus 11.os abuelos (triple linaje) y tus 12.os abuelos · El horizonte más antiguo de tu mamá Artemia',
+          dates: '1595 – 1606 · Sagrario de Valladolid (Morelia), Michoacán',
+          branch: 'artemia',
+          badge: '1595 y 1600 · Tres caminos directos',
+          summary: 'En la Valladolid recién trazada de 1595 vivieron Diego Ruiz Cortés y doña Leonor de Chávez y Corona —tres veces tus antepasados directos—, junto a tus duodécimos abuelos Pedro de la Huerta y Leonor Gutiérrez (1600).',
+          chain: ['Cata', 'Tres ramas de tu abuelo Graciano', 'Tus 11.os y 12.os abuelos en la Valladolid de 1595 y 1600'],
+          story: [
+            'En los libros más antiguos del Sagrario de Morelia (1595, Cofradía del Rosario de 1598, bautismo de tu décimo abuelo don Manuel Ruiz Cortés en enero de 1603 y bautismo de Álvaro el 31 de julio de 1606) brillan tus undécimos abuelos: Diego Ruiz Cortés y doña Leonor de Chávez y Corona.',
+            'Al juntar las dispensas de 1657, 1726 y 1748 queda probado algo extraordinario: desciendes de esta sola pareja tres veces distintas a través de tu abuelo Graciano —una vez por su padre (vía don Juan Ortiz Cortés) y dos veces por su madre Rosa Ayala (vía los hermanos don Andrés y don Felipe Cortés).',
+            'Y en la misma Valladolid de 1600, siguiendo la línea materna de doña Juana de la Huerta y Liébano (esposa de don Andrés Cortés), las actas de Morelia alcanzan una generación todavía más honda: tus duodécimos abuelos Pedro de la Huerta y Leonor Gutiérrez, padres de Pedro de la Huerta Agüero —completando catorce generaciones documentadas en la rama de tu mamá Artemia.'
+          ],
+          highlights: [
+            'Diego Ruiz Cortés × Doña Leonor de Chávez y Corona (1595, 1598, 1603 y 31 de julio de 1606 en el Sagrario de Morelia): tres veces tus undécimos abuelos directos.',
+            'Pedro de la Huerta × Leonor Gutiérrez (bautismo de 1600 en Morelia): tus duodécimos abuelos, la generación más profunda documentada del lado de tu mamá Artemia.',
+            'Nota histórica honesta: las hipótesis sobre un origen en España en 1559 o parentescos secundarios con fray Diego de Chávez permanecen en estudio y no se afirman aquí como hechos probados.'
+          ],
+          docs: [
+            { asset: 'assets/rec_artemia_1606_diego_ruiz_cortes_1595.jpg', label: 'Diego Ruiz Cortés y Doña Leonor Corona en Morelia (31 jul. 1606)' },
+            { asset: 'assets/rec_artemia_1726_cortes_consanguinity.jpg', label: 'Dispensa de 1726 que confirma los tres caminos hasta 1595' }
           ]
         }
       ]
